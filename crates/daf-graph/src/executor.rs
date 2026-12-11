@@ -297,7 +297,7 @@ impl GraphExecutor {
         let graph_name = self.graph.read().name.clone();
         info!(graph = %graph_name, "starting graph execution");
 
-        // Plan waves.
+        // Estimate progress once. Real outcomes may unlock different branches.
         let scheduler = match self.max_concurrency {
             Some(max) => WaveScheduler::with_max_concurrency(max),
             None => WaveScheduler::new(),
@@ -316,10 +316,13 @@ impl GraphExecutor {
             "execution plan ready"
         );
 
+        let planned_waves = plan.waves.len();
+        drop(plan);
+
         *self.timing.write() = Some(ExecutionTiming {
             start,
             wave: 0,
-            total: plan.waves.len(),
+            total: planned_waves,
             elapsed: None,
         });
         let concurrency_semaphore = self
@@ -329,21 +332,19 @@ impl GraphExecutor {
         // Execute wave by wave.
         let mut wave_number = 0;
         loop {
-            // Re-plan from actual outcomes: success-only simulation cannot
-            // predict failure recovery branches.
+            // Select only the current wave so failure recovery follows live state.
             let wave = {
                 let mut graph = self.graph.write();
                 graph.skip_impossible_nodes();
-                scheduler.plan_waves(&graph)?.waves.into_iter().next()
+                scheduler.next_wave(&graph, wave_number)?
             };
-            let Some(mut wave) = wave else {
+            let Some(wave) = wave else {
                 break;
             };
-            wave.wave_number = wave_number;
             *self.timing.write() = Some(ExecutionTiming {
                 start,
                 wave: wave_number,
-                total: plan.waves.len().max(wave_number + 1),
+                total: planned_waves.max(wave_number + 1),
                 elapsed: None,
             });
             // Check cancellation.
@@ -707,6 +708,46 @@ mod tests {
         );
         assert_eq!(
             executor.graph().read().get_node(cleanup).unwrap().state,
+            NodeState::Succeeded
+        );
+    }
+
+    #[tokio::test]
+    async fn recovery_extends_the_initial_wave_estimate() {
+        let mut graph = ExecutionGraph::new("extra-wave");
+        let root = graph.add_node(make_task("root"));
+        let recovery = graph.add_node(make_task("recovery"));
+        graph
+            .add_edge(
+                Edge::new(root, recovery, EdgeKind::Conditional)
+                    .with_condition(crate::edge::EdgeCondition::OnFailure),
+            )
+            .unwrap();
+        assert_eq!(
+            WaveScheduler::new().plan_waves(&graph).unwrap().waves.len(),
+            1
+        );
+
+        let handler: TaskHandler = Arc::new(move |id| {
+            Box::pin(async move {
+                if id == root {
+                    Err("failed".into())
+                } else {
+                    Ok(())
+                }
+            })
+        });
+        let waves = Arc::new(RwLock::new(Vec::new()));
+        let observed = waves.clone();
+        let executor = GraphExecutor::new(graph, handler).on_wave_complete(Box::new(move |wave| {
+            observed.write().push(wave);
+            Box::pin(async {})
+        }));
+        let progress = executor.execute().await.unwrap();
+        assert_eq!(*waves.read(), [0, 1]);
+        assert_eq!((progress.current_wave, progress.total_waves), (1, 2));
+        assert_eq!(
+            executor.graph().read().get_node(recovery).unwrap().state,
             NodeState::Succeeded
         );
     }

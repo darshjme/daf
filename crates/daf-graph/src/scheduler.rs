@@ -2,8 +2,8 @@
 //!
 //! Groups ready nodes into "waves" — sets of nodes that can execute in
 //! parallel because they have no mutual dependencies. Respects concurrency
-//! limits and priority ordering. Produces an `ExecutionPlan` that the
-//! executor consumes.
+//! limits and priority ordering. The executor estimates progress from a
+//! success-only plan and selects each wave from the actual outcomes.
 
 use crate::dag::ExecutionGraph;
 use crate::error::GraphError;
@@ -65,8 +65,7 @@ impl ExecutionPlan {
 
 /// Schedules graph nodes into waves for parallel execution.
 ///
-/// The scheduler does not execute anything — it only produces a plan.
-/// The `GraphExecutor` consumes the plan and drives actual execution.
+/// Planning and execution share the same selection rules for ready nodes.
 pub struct WaveScheduler {
     /// Maximum number of nodes that can run concurrently in a single wave.
     /// `None` means unlimited.
@@ -88,81 +87,73 @@ impl WaveScheduler {
         }
     }
 
-    /// Plan waves from the current graph state.
-    ///
-    /// Simulates execution by marking nodes as "planned" (without actually
-    /// changing the graph) to determine wave groupings. Nodes within each
-    /// wave are sorted by priority (descending).
-    #[instrument(skip(self, graph))]
-    pub fn plan_waves(&self, graph: &ExecutionGraph) -> Result<ExecutionPlan, GraphError> {
+    /// Select one wave from current node states without simulating future outcomes.
+    pub(crate) fn next_wave(
+        &self,
+        graph: &ExecutionGraph,
+        wave_number: usize,
+    ) -> Result<Option<Wave>, GraphError> {
         if self.max_concurrency == Some(0) {
             return Err(GraphError::InvalidConfiguration(
                 "max concurrency must be positive".into(),
             ));
         }
-        if graph.node_count() == 0 {
-            return Ok(ExecutionPlan {
-                waves: vec![],
-                total_estimated_duration: Duration::ZERO,
-                parallelism_factor: 0.0,
-            });
+        let mut ready = graph.ready_nodes();
+        if ready.is_empty() {
+            return Ok(None);
         }
 
-        // Work on a clone so we don't mutate the real graph.
+        // Sort by priority (highest first), then by name for determinism.
+        ready.sort_by(|a, b| {
+            let pa = graph.get_node(*a).map(|n| n.priority).unwrap_or(0);
+            let pb = graph.get_node(*b).map(|n| n.priority).unwrap_or(0);
+            pb.cmp(&pa).then_with(|| {
+                let na = graph.get_node(*a).map(|n| n.name.as_str()).unwrap_or("");
+                let nb = graph.get_node(*b).map(|n| n.name.as_str()).unwrap_or("");
+                na.cmp(nb)
+            })
+        });
+
+        // Apply concurrency limit.
+        if let Some(max) = self.max_concurrency {
+            ready.truncate(max);
+        }
+
+        // Calculate estimated duration for this wave (max of all nodes).
+        let estimated_duration = ready
+            .iter()
+            .filter_map(|id| graph.get_node(*id).and_then(|n| n.estimated_duration))
+            .max()
+            .unwrap_or(Duration::from_secs(1));
+
+        Ok(Some(Wave {
+            wave_number,
+            nodes: ready,
+            estimated_duration,
+        }))
+    }
+
+    /// Estimate waves assuming every scheduled node succeeds.
+    #[instrument(skip(self, graph))]
+    pub fn plan_waves(&self, graph: &ExecutionGraph) -> Result<ExecutionPlan, GraphError> {
         let mut sim = graph.clone();
         let mut waves = Vec::new();
-        let mut wave_number = 0;
         let mut total_planned = 0;
 
-        loop {
-            let mut ready = sim.ready_nodes();
-            if ready.is_empty() {
-                break;
+        while let Some(wave) = self.next_wave(&sim, waves.len())? {
+            debug!(
+                wave = wave.wave_number,
+                nodes = wave.nodes.len(),
+                "planned wave"
+            );
+            total_planned += wave.nodes.len();
+            for &id in &wave.nodes {
+                sim.mark_complete(id, NodeState::Succeeded, None)?;
             }
-
-            // Sort by priority (highest first), then by name for determinism.
-            ready.sort_by(|a, b| {
-                let pa = sim.get_node(*a).map(|n| n.priority).unwrap_or(0);
-                let pb = sim.get_node(*b).map(|n| n.priority).unwrap_or(0);
-                pb.cmp(&pa).then_with(|| {
-                    let na = sim.get_node(*a).map(|n| n.name.as_str()).unwrap_or("");
-                    let nb = sim.get_node(*b).map(|n| n.name.as_str()).unwrap_or("");
-                    na.cmp(nb)
-                })
-            });
-
-            // Apply concurrency limit.
-            if let Some(max) = self.max_concurrency {
-                ready.truncate(max);
-            }
-
-            // Calculate estimated duration for this wave (max of all nodes).
-            let estimated_duration = ready
-                .iter()
-                .filter_map(|id| sim.get_node(*id).and_then(|n| n.estimated_duration))
-                .max()
-                .unwrap_or(Duration::from_secs(1));
-
-            let wave = Wave {
-                wave_number,
-                nodes: ready.clone(),
-                estimated_duration,
-            };
-
-            debug!(wave = wave_number, nodes = ready.len(), "planned wave");
-
-            total_planned += ready.len();
-
-            // Simulate completion of all nodes in this wave.
-            for id in &ready {
-                let _ = sim.mark_complete(*id, NodeState::Succeeded, None);
-            }
-
             waves.push(wave);
-            wave_number += 1;
 
             // Safety valve: prevent infinite loops.
-            if wave_number > graph.node_count() {
+            if waves.len() > graph.node_count() {
                 break;
             }
         }
@@ -288,6 +279,22 @@ mod tests {
         assert_eq!(plan.waves.len(), 2);
         assert!(plan.waves[0].nodes.len() <= 2);
         assert_eq!(plan.total_nodes(), 3);
+    }
+
+    #[test]
+    fn next_wave_orders_and_caps_before_estimating_without_advancing_state() {
+        let mut graph = ExecutionGraph::new("selection");
+        graph.add_node(make_task("beta").with_estimated_duration(Duration::from_secs(20)));
+        let alpha =
+            graph.add_node(make_task("alpha").with_estimated_duration(Duration::from_secs(3)));
+        let urgent = graph.add_node(make_task("urgent").with_priority(10));
+        let scheduler = WaveScheduler::with_max_concurrency(2);
+
+        let wave = scheduler.next_wave(&graph, 4).unwrap().unwrap();
+        assert_eq!(wave.wave_number, 4);
+        assert_eq!(wave.nodes, [urgent, alpha]);
+        assert_eq!(wave.estimated_duration, Duration::from_secs(3));
+        assert!(graph.nodes().all(|node| node.state == NodeState::Pending));
     }
 
     #[test]
