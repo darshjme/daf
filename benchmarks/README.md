@@ -49,3 +49,13 @@ cargo bench --locked -p daf-benchmarks --bench graph_execution
 ```
 
 The `daf_graph/{chain,fork_join}` groups exercise graph construction, topological sort, wave planning at cap four, critical path and full breadth-first traversal at 10, 100 and 1,000 nodes. Each operation uses the public graph implementation. The earlier `BenchDag` measured a local substitute, so start a fresh baseline.
+
+## What changes as the chain grows?
+
+The follow-up runs chains of 10, 50, 100 and 200 immediate handlers at cap four. Each handler records its ID once. The example checks the complete sequence against the topological order after timing. It rotates the lengths between rounds and keeps eight times per length after two warmups.
+
+```sh
+cargo run --locked --release -q -p daf-benchmarks --example chain_scaling > scaling.json
+```
+
+Keep these observations separate from the paired experiment, which traces both entry and exit. The [research guide](../research/README.md) describes how to compare two implementations at a fixed cap.
