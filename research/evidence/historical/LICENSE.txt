@@ -1,0 +1,8 @@
+Copyright 2026 Darshankumar Joshi
+
+This manuscript and curated evidence package, including the analysis script and diagrams, are licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt this material subject to the license's attribution and other terms. Indicate modifications and do not imply endorsement. The separately linked DAF software repository is not relicensed by this notice; its existing license and third-party notices apply.

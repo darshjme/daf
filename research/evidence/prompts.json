@@ -1,0 +1,283 @@
+{
+  "encoding": "o200k_base",
+  "rows": [
+    {
+      "arm": "default",
+      "calls": 2,
+      "case": "spaced",
+      "diff_bytes": 8125,
+      "prompt_bytes": 17487,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 8745,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "28736cc319ecfea9e33dec2e306f5b2743e6695396ca851db12cb2f8822cffb6",
+          "tokens": 2634
+        },
+        "security": {
+          "bytes": 8742,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "3e326a0c646354c83d18b30fa95c7231323c1076a42e0599ffab6f16799a5194",
+          "tokens": 2634
+        }
+      },
+      "tokens": 5268
+    },
+    {
+      "arm": "narrow",
+      "calls": 2,
+      "case": "spaced",
+      "diff_bytes": 3427,
+      "prompt_bytes": 8091,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 4047,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "3f787bc3c509f78fbfd03b7dfaf332f28db2e528b4d9acfc6fcf0dcc93723db6",
+          "tokens": 1242
+        },
+        "security": {
+          "bytes": 4044,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "fa97deabbf83e133a309720efb53aeded20e6eb0c96288a294d4c25b64e09c33",
+          "tokens": 1242
+        }
+      },
+      "tokens": 2484
+    },
+    {
+      "arm": "with_cards",
+      "calls": 2,
+      "case": "spaced",
+      "diff_bytes": 3427,
+      "prompt_bytes": 9995,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 4979,
+          "card_bytes": 932,
+          "cards": [
+            "postgres.null-unique",
+            "node.pg-transaction",
+            "python.cancellation"
+          ],
+          "omitted": 1,
+          "sha256": "ac6cdd6625464c69bc539b12e98be63e0877d9964d31155b8816b46a0d2fb129",
+          "tokens": 1439
+        },
+        "security": {
+          "bytes": 5016,
+          "card_bytes": 972,
+          "cards": [
+            "postgres.row-policy",
+            "node.pg-identifiers",
+            "python.django-params"
+          ],
+          "omitted": 0,
+          "sha256": "d29f0181e4b4915bcc00b4f6507698f3e906a93bdf180007627815a9219ea0e1",
+          "tokens": 1444
+        }
+      },
+      "tokens": 2883
+    },
+    {
+      "arm": "default",
+      "calls": 2,
+      "case": "adjacent",
+      "diff_bytes": 3727,
+      "prompt_bytes": 8691,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 4347,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "f10804999f8e43538e9f9bc6252affb9ca23562776ba22ecf109917c408143c3",
+          "tokens": 1298
+        },
+        "security": {
+          "bytes": 4344,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "7925c699ab067387817638c6ec45c3c7cca87fbfd78ff38e9f577d47e4397b20",
+          "tokens": 1298
+        }
+      },
+      "tokens": 2596
+    },
+    {
+      "arm": "narrow",
+      "calls": 2,
+      "case": "adjacent",
+      "diff_bytes": 2161,
+      "prompt_bytes": 5559,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 2781,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "d34867bf5e2ecc50f4e4d6599f780578a3fb236a5d97b0153cca200849d109b7",
+          "tokens": 834
+        },
+        "security": {
+          "bytes": 2778,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "1990af6b900831f0c03903d27bd1c657dfb505bad418994513581a67474499b9",
+          "tokens": 834
+        }
+      },
+      "tokens": 1668
+    },
+    {
+      "arm": "with_cards",
+      "calls": 2,
+      "case": "adjacent",
+      "diff_bytes": 2161,
+      "prompt_bytes": 7463,
+      "replaced_lines": 9,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 3713,
+          "card_bytes": 932,
+          "cards": [
+            "postgres.null-unique",
+            "node.pg-transaction",
+            "python.cancellation"
+          ],
+          "omitted": 1,
+          "sha256": "7af8faf382f130feb1d094eb6ce0c4ed28382192e167112f788274c69b86089a",
+          "tokens": 1031
+        },
+        "security": {
+          "bytes": 3750,
+          "card_bytes": 972,
+          "cards": [
+            "postgres.row-policy",
+            "node.pg-identifiers",
+            "python.django-params"
+          ],
+          "omitted": 0,
+          "sha256": "ffcabaddf9da88e41922942bfc0bdfb91f45446f048f38ce8d661d2b2206b767",
+          "tokens": 1036
+        }
+      },
+      "tokens": 2067
+    },
+    {
+      "arm": "default",
+      "calls": 2,
+      "case": "dense",
+      "diff_bytes": 23809,
+      "prompt_bytes": 48855,
+      "replaced_lines": 180,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 24429,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "5c1a117faed6257db51ae69d4b84edd898ae568b923f9ac4b9ab55cb2dd35154",
+          "tokens": 7501
+        },
+        "security": {
+          "bytes": 24426,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "6f9667a56c6ed30176962a6774933b60115146c92ba04f0ee44396e0af61d30a",
+          "tokens": 7501
+        }
+      },
+      "tokens": 15002
+    },
+    {
+      "arm": "narrow",
+      "calls": 2,
+      "case": "dense",
+      "diff_bytes": 23809,
+      "prompt_bytes": 48855,
+      "replaced_lines": 180,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 24429,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "5c1a117faed6257db51ae69d4b84edd898ae568b923f9ac4b9ab55cb2dd35154",
+          "tokens": 7501
+        },
+        "security": {
+          "bytes": 24426,
+          "card_bytes": 0,
+          "cards": [],
+          "omitted": 0,
+          "sha256": "6f9667a56c6ed30176962a6774933b60115146c92ba04f0ee44396e0af61d30a",
+          "tokens": 7501
+        }
+      },
+      "tokens": 15002
+    },
+    {
+      "arm": "with_cards",
+      "calls": 2,
+      "case": "dense",
+      "diff_bytes": 23809,
+      "prompt_bytes": 50759,
+      "replaced_lines": 180,
+      "resume_calls": 0,
+      "roles": {
+        "correctness": {
+          "bytes": 25361,
+          "card_bytes": 932,
+          "cards": [
+            "postgres.null-unique",
+            "node.pg-transaction",
+            "python.cancellation"
+          ],
+          "omitted": 1,
+          "sha256": "dcc86f55f9d814e2318922bdddd5757897e8cb84a42f7b98f269c49860df92c0",
+          "tokens": 7698
+        },
+        "security": {
+          "bytes": 25398,
+          "card_bytes": 972,
+          "cards": [
+            "postgres.row-policy",
+            "node.pg-identifiers",
+            "python.django-params"
+          ],
+          "omitted": 0,
+          "sha256": "927148890f8f2294bd185333680eaf126a4fe3d9867f926992b01d8df9c87945",
+          "tokens": 7703
+        }
+      },
+      "tokens": 15401
+    }
+  ],
+  "schema": "daf.prompt_fixture.v1",
+  "tiktoken": "0.14.0"
+}

@@ -1,0 +1,189 @@
+{
+  "policy": "Whitelisted numeric/score fields retained; commands, raw events, thread IDs and private paths omitted. Behavior logs are reduced to the integer passed count; artifact paths omitted. Original hashes identify local source bytes, not the transformed release files.",
+  "sources": [
+    {
+      "source": "e2e/scored/seed201-repeat1-native/score.json",
+      "sha256_original": "67b92848fbf5a63d5fafffeca3a243c980c3fb5809a1e674ef7c6ee954b4e5c6"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat1-native/execution.json",
+      "sha256_original": "e4a200d1d09b56dc994d37d66dd5f0b032a6da8f990a9efc38ac6dbda2f2858a"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat1-daf/score.json",
+      "sha256_original": "59893dcde7ccb5842c62e6fae0a56d797269bb4e4f569ff386bf9c0a333d2c13"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat1-daf/execution.json",
+      "sha256_original": "6560d03221e3188a572fb296e0ff930c10d9f8773f696fceca6c5903b9a2974d"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat2-native/score.json",
+      "sha256_original": "34b46818c87047ac43ce9072b5a546b3faadcf1167c858a943197b8fa4909b72"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat2-native/execution.json",
+      "sha256_original": "6a1df45f381cad1ed4c934613353aa3a6b600c77f5cc988368c4ccacdeb7cc60"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat2-daf/score.json",
+      "sha256_original": "9ff16721ec2457850d949c3c239cb66562c574d0304a535c3766b963bcc504f0"
+    },
+    {
+      "source": "e2e/scored/seed201-repeat2-daf/execution.json",
+      "sha256_original": "0c20b753453d7b887d04c8283a43967e136001721bfe076e1505a53b72fe6dc0"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat1-native/score.json",
+      "sha256_original": "1e50184fcdd2a2b21227bddc0ac1b65c881431868e25ec5a05c3f37baa372ff3"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat1-native/execution.json",
+      "sha256_original": "63aaa0e941c5e23e405ce42108d9bae1e3d46153c880a9aa78e0f77c4365891f"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat1-daf/score.json",
+      "sha256_original": "8f44d40d2f822339f6ddbb876efa65d154fbb6a535d5c0550a9877d83aef84cf"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat1-daf/execution.json",
+      "sha256_original": "94074bf50d48150ae104403cf69cb5155ce581ee4e5315ff5e7dc96851de2a73"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat2-native/score.json",
+      "sha256_original": "f6892799667bc7342a1f0f1471a1975e1ef5057a2ca29c43f906d026086c90db"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat2-native/execution.json",
+      "sha256_original": "194d87492b0f641fc5e2babe423aac36a0d89829fa67dbbec2424a7c949967fb"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat2-daf/score.json",
+      "sha256_original": "db9176617de4306562670ad0df7955c1ccdfa47f42724788504cd48dfe976bf8"
+    },
+    {
+      "source": "e2e/scored/seed202-repeat2-daf/execution.json",
+      "sha256_original": "316081dd3a075d3d8f67a05baf080be73191659409639bf47981eb5e59845642"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat1-native/score.json",
+      "sha256_original": "ffa91333f9e0fdd0672c23266727a5f3389516930619df32aed5da060ca1c103"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat1-native/execution.json",
+      "sha256_original": "0f03d9da5a3c7cb14ea18eecc4444b402edb58d88532478517c892068a19cc98"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat1-daf/score.json",
+      "sha256_original": "124906a43ae77c2bc4386dfbeb5295f799f3be65081861a9a5900e0189fbbf6c"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat1-daf/execution.json",
+      "sha256_original": "26bfc66031e85630cb90c53036cb606daecdd5bff93b8752a6267cc500c21d41"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat2-native/score.json",
+      "sha256_original": "ddcc4121f5666261849c812139d0cdc9ede3116bdcd2d36444082f09ea7b753e"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat2-native/execution.json",
+      "sha256_original": "1b663ccc353732e5feb564d6332f5784ac77b56dc1d4005926fb509db46de28a"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat2-daf/score.json",
+      "sha256_original": "7d6f714de6ebe1a85a23e7aadb77d7e0f848bc396f5e36368d34678e877d7b90"
+    },
+    {
+      "source": "e2e/scored/seed203-repeat2-daf/execution.json",
+      "sha256_original": "9f82b975a2406ab2d4466a4d318b5ed69fddddecefb4b0073f4c24b00535a4bf"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat1-native/score.json",
+      "sha256_original": "f42e820609619554a54480ab820df228d500120301e532880b6862936dc2cb40"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat1-native/execution.json",
+      "sha256_original": "3f2ac84e806af716ffbdba517123cc4fa8d25f23e7097e42c88ff7d70a3939b9"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat1-daf/score.json",
+      "sha256_original": "14a5e1825180b57240e52802e29fae91a1d9272fcd39aba878ef9b2fe10e2863"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat1-daf/execution.json",
+      "sha256_original": "50916e8162ac823d915ce5c5f1fe7788b698b95a43995522b0e37e2c80c40426"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat2-native/score.json",
+      "sha256_original": "6d688eb89351842c8f45f739100c66832fd56789243abe503e8191236c8f84c6"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat2-native/execution.json",
+      "sha256_original": "c91d14ff681c90fad954ae4c32bf2cd167830a1a406885ddc0813e3606caed8f"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat2-daf/score.json",
+      "sha256_original": "6d5eeec3b08e77e04d8d73c18dbc27b22b1026d8dc0cc9e8e41f22a42c9e6946"
+    },
+    {
+      "source": "e2e/scored/seed204-repeat2-daf/execution.json",
+      "sha256_original": "2b7355ee7a0b54c6e8db5a688de0c4e5ebd384d35eca3c2e0783328f19405295"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-native/score.json",
+      "sha256_original": "29f151f20995d4e1a8dbf3a36a830544eb7bf3dd0e7c7e646383535c85606c12"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-native/execution.json",
+      "sha256_original": "9642a51b3121afebc99e1c5299b3a15a18bcfb8c8c5a9a3242ba132c79546b41"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-native/behavior.log",
+      "sha256_original": "d29791f39186656380e7493a94717ebfa955e1a02dc28fd233cdce8678aa445e"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-daf/score.json",
+      "sha256_original": "70138cf871083e91a438d977d7a9938b6d6f7444b3b418bc896e7130f38abbae"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-daf/execution.json",
+      "sha256_original": "71ed41678eb15921dcaa8539971db5c570371b906b99738f89354c4c91925416"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair1-daf/behavior.log",
+      "sha256_original": "07cd867fd9eaf2229fa06492bbd876b6834835fde2000618fbfa53046197d902"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-native/score.json",
+      "sha256_original": "7c3056a470a78be1a2da105939ef4082e8566c7f5268532fb542c9f7f4323715"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-native/execution.json",
+      "sha256_original": "6799721ee435bb3f5a2a69cfce6f6c0ab117f915047d41015b834833b2d70b86"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-native/behavior.log",
+      "sha256_original": "4534b31b4ccd199d5531f4583af964163688bdb16b16ccae41ee11a1fec7b420"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-daf/score.json",
+      "sha256_original": "f92dca0b78792365458576e057564849ad05ba1e71854d327b64f91b0cf529e7"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-daf/execution.json",
+      "sha256_original": "a39b006b04031a477c22a401ee930ac18071d10081579628a6a5a5a67d13abb7"
+    },
+    {
+      "source": "coding-comparison/corrected/runs/pair2-daf/behavior.log",
+      "sha256_original": "d99e8e320201a0b40fdffcb5c1b51148e171f4dbdec5731f4616e48c337bdf71"
+    },
+    {
+      "source": "e2e/METHOD.md",
+      "sha256_original": "51ce5be7ab0649b2f8f043dbd0e4e069bf6d2247c59e314c0c938bd0f5add79d"
+    },
+    {
+      "source": "coding-comparison/corrected/METHOD.md",
+      "sha256_original": "a9ae512d970dd42ee3035b8dafceeeab32caff04d7c4a2cc41999edaaa0ab520"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "audit_date": "2026-10-29",
+  "status": "Historical saved results; no fresh model inference or behavioral tests run",
+  "ledger": {
+    "workflow_runs": 16,
+    "completed_pairs": 8,
+    "arms": {
+      "daf": {
+        "attempted": 8,
+        "correct": 8,
+        "configuration_valid": 8,
+        "node_correct": {
+          "A": 8,
+          "B": 8,
+          "C": 8
+        },
+        "median_seconds": 18.109388521
+      },
+      "native": {
+        "attempted": 8,
+        "correct": 8,
+        "configuration_valid": 8,
+        "node_correct": {
+          "A": 8,
+          "B": 8,
+          "C": 8
+        },
+        "median_seconds": 65.450353396
+      }
+    },
+    "pairs": [
+      {
+        "seed": 201,
+        "repeat": 1,
+        "native_seconds": 70.564585583,
+        "daf_seconds": 18.546480833000004,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.80474259340044
+      },
+      {
+        "seed": 201,
+        "repeat": 2,
+        "native_seconds": 69.53074016699999,
+        "daf_seconds": 16.954699042000016,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 4.1009716536258844
+      },
+      {
+        "seed": 202,
+        "repeat": 1,
+        "native_seconds": 65.66159887500001,
+        "daf_seconds": 17.856250042,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.677233390020649
+      },
+      {
+        "seed": 202,
+        "repeat": 2,
+        "native_seconds": 64.434593083,
+        "daf_seconds": 18.362527000000004,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.509026458232028
+      },
+      {
+        "seed": 203,
+        "repeat": 1,
+        "native_seconds": 62.785588292,
+        "daf_seconds": 17.402196666999995,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.6079116615812703
+      },
+      {
+        "seed": 203,
+        "repeat": 2,
+        "native_seconds": 67.46845404199999,
+        "daf_seconds": 18.623804542000016,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.6226998565114097
+      },
+      {
+        "seed": 204,
+        "repeat": 1,
+        "native_seconds": 62.83693975,
+        "daf_seconds": 16.880856958000038,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.7223785443084885
+      },
+      {
+        "seed": 204,
+        "repeat": 2,
+        "native_seconds": 65.239107917,
+        "daf_seconds": 18.434310542000052,
+        "native_correct": true,
+        "daf_correct": true,
+        "native_valid": true,
+        "daf_valid": true,
+        "paired_latency_ratio": 3.5390044975298443
+      }
+    ],
+    "median_paired_latency_ratio": 3.649966623266029,
+    "observed_leaf_overlap": {
+      "native": {
+        "overlapped": 0,
+        "observed": 8
+      },
+      "daf": {
+        "overlapped": 8,
+        "observed": 8
+      }
+    }
+  },
+  "corrected_coding": {
+    "attempted_workflows": 4,
+    "valid_correct_pairs": 2,
+    "arms": {
+      "native": {
+        "attempted": 2,
+        "passed": 2,
+        "median_seconds_all_recorded": 97.682203354,
+        "overlapped": 2
+      },
+      "daf": {
+        "attempted": 2,
+        "passed": 2,
+        "median_seconds_all_recorded": 39.247160896000004,
+        "overlapped": 2
+      }
+    },
+    "pairs": [
+      {
+        "pair": 1,
+        "native_seconds": 104.017180208,
+        "daf_seconds": 40.014272625000004,
+        "ratio": 2.599501962282639
+      },
+      {
+        "pair": 2,
+        "native_seconds": 91.34722649999998,
+        "daf_seconds": 38.480049167000004,
+        "ratio": 2.3738853893757024
+      }
+    ],
+    "median_paired_native_over_daf": 2.4866936758291707,
+    "frozen_hash_mismatches": [],
+    "frozen_hash_note": "frozen_hash_mismatches is a historical field from SUMMARY.json, not a claim that all external paths remain available today."
+  },
+  "provenance": [
+    {
+      "source_path": "e2e/RESULTS.json",
+      "sha256": "02dadfb0f28ba246b5f2c0fa15cdf50d27453df3a4583a75171a98bd37fb4027"
+    },
+    {
+      "source_path": "e2e/METHOD.md",
+      "sha256": "51ce5be7ab0649b2f8f043dbd0e4e069bf6d2247c59e314c0c938bd0f5add79d"
+    },
+    {
+      "source_path": "e2e/REPORT.md",
+      "sha256": "3114283e1d910d2521a22001b7602070239860006f1786f9a4d91274cb33ad06"
+    },
+    {
+      "source_path": "e2e/FROZEN.json",
+      "sha256": "77c006735e940dda35025be16be9b2ddd5142249e1aeacd152cb9d42aee59868"
+    },
+    {
+      "source_path": "coding-comparison/corrected/RESULTS.json",
+      "sha256": "c5af3b31ef0112bbcd80ed08cedf0ef31789bad93c3b983f6aa74f6710723351"
+    },
+    {
+      "source_path": "coding-comparison/corrected/SUMMARY.json",
+      "sha256": "cf58ce2ed583bc4db33e16c4b6c3a83f915d75b9a52e3dca03515caf88ff06ee"
+    },
+    {
+      "source_path": "coding-comparison/corrected/METHOD.md",
+      "sha256": "a9ae512d970dd42ee3035b8dafceeeab32caff04d7c4a2cc41999edaaa0ab520"
+    },
+    {
+      "source_path": "coding-comparison/corrected/REPORT.md",
+      "sha256": "0f90fda8fe6e147de614377200da66b7a0985cfc8b54b923e06ebc6c7fb58cd1"
+    },
+    {
+      "source_path": "coding-comparison/corrected/FROZEN.json",
+      "sha256": "2b402f66534908c22561adbc68ac42c924ec89673c30f33e407c79b8508c5646"
+    }
+  ],
+  "limitations": [
+    "Four unique synthetic ledger fixtures repeated twice; coding two pairs on one task family.",
+    "Current repository is not established identical to experimental adapted snapshots.",
+    "Original invalid coding batch excluded in full because output schema differed between arms.",
+    "Native coordinator and DAF deterministic scheduler differ in context and overhead; no isolated protocol causality.",
+    "Do not add parent and child usage scopes; no billed-cost savings established.",
+    "Sept13 v1/v2 and Claude results are separate, inaccessible primary artifacts and excluded here."
+  ]
+}

@@ -1,0 +1,518 @@
+[
+  {
+    "arm": "native",
+    "seed": 201,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 70564.585583,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed201-repeat1-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 70.564585583
+  },
+  {
+    "arm": "daf",
+    "seed": 201,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 18546.480833000005,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed201-repeat1-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 18.546480833000004
+  },
+  {
+    "arm": "native",
+    "seed": 201,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 69530.740167,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed201-repeat2-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 69.53074016699999
+  },
+  {
+    "arm": "daf",
+    "seed": 201,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 16954.699042000015,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed201-repeat2-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 16.954699042000016
+  },
+  {
+    "arm": "native",
+    "seed": 202,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 65661.59887500001,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed202-repeat1-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 65.66159887500001
+  },
+  {
+    "arm": "daf",
+    "seed": 202,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 17856.250042,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed202-repeat1-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 17.856250042
+  },
+  {
+    "arm": "native",
+    "seed": 202,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 64434.59308299999,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed202-repeat2-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 64.434593083
+  },
+  {
+    "arm": "daf",
+    "seed": 202,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 18362.527000000002,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed202-repeat2-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 18.362527000000004
+  },
+  {
+    "arm": "native",
+    "seed": 203,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 62785.588292,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed203-repeat1-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 62.785588292
+  },
+  {
+    "arm": "daf",
+    "seed": 203,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 17402.196666999997,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed203-repeat1-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 17.402196666999995
+  },
+  {
+    "arm": "native",
+    "seed": 203,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 67468.454042,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed203-repeat2-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 67.46845404199999
+  },
+  {
+    "arm": "daf",
+    "seed": 203,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 18623.804542000016,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed203-repeat2-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 18.623804542000016
+  },
+  {
+    "arm": "native",
+    "seed": 204,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 62836.93975,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed204-repeat1-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 62.83693975
+  },
+  {
+    "arm": "daf",
+    "seed": 204,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 16880.856958000037,
+    "cohort": "ledger",
+    "repeat": 1,
+    "run_id": "seed204-repeat1-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 16.880856958000038
+  },
+  {
+    "arm": "native",
+    "seed": 204,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "topology_valid": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 65239.107917,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed204-repeat2-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 65.239107917
+  },
+  {
+    "arm": "daf",
+    "seed": 204,
+    "answer_correct": true,
+    "node_correct": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "configuration_valid": true,
+    "execution_completed": true,
+    "correct": true,
+    "checks": {
+      "exit_code_zero": true,
+      "within_900_second_deadline": true,
+      "completion_declared": true,
+      "three_verified_ddal_memory_results": true,
+      "synthesis_after_successful_leaves": true,
+      "worker_model_effort_verified": true,
+      "workers_used_no_tools": true,
+      "worker_event_logs_present": true,
+      "evidence_parseable": true
+    },
+    "elapsed_ms": 18434.31054200005,
+    "cohort": "ledger",
+    "repeat": 2,
+    "run_id": "seed204-repeat2-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 18.434310542000052
+  },
+  {
+    "pair": 1,
+    "arm": "native",
+    "seconds": 104.017180208,
+    "execution_ok": true,
+    "behavior_pass": true,
+    "configuration_valid": true,
+    "snapshot_unchanged": true,
+    "leaf_overlap": true,
+    "passed": true,
+    "error": null,
+    "cohort": "corrected_coding",
+    "run_id": "pair1-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 104.017180208,
+    "historical_behavior_cases_passed": 187
+  },
+  {
+    "pair": 1,
+    "arm": "daf",
+    "seconds": 40.014272625000004,
+    "execution_ok": true,
+    "behavior_pass": true,
+    "configuration_valid": true,
+    "snapshot_unchanged": true,
+    "leaf_overlap": true,
+    "passed": true,
+    "error": null,
+    "cohort": "corrected_coding",
+    "run_id": "pair1-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 40.014272625000004,
+    "historical_behavior_cases_passed": 187
+  },
+  {
+    "pair": 2,
+    "arm": "native",
+    "seconds": 91.34722649999998,
+    "execution_ok": true,
+    "behavior_pass": true,
+    "configuration_valid": true,
+    "snapshot_unchanged": true,
+    "leaf_overlap": true,
+    "passed": true,
+    "error": null,
+    "cohort": "corrected_coding",
+    "run_id": "pair2-native",
+    "execution_exit_code": 0,
+    "execution_seconds": 91.34722649999998,
+    "historical_behavior_cases_passed": 187
+  },
+  {
+    "pair": 2,
+    "arm": "daf",
+    "seconds": 38.480049167000004,
+    "execution_ok": true,
+    "behavior_pass": true,
+    "configuration_valid": true,
+    "snapshot_unchanged": true,
+    "leaf_overlap": true,
+    "passed": true,
+    "error": null,
+    "cohort": "corrected_coding",
+    "run_id": "pair2-daf",
+    "execution_exit_code": 0,
+    "execution_seconds": 38.480049167000004,
+    "historical_behavior_cases_passed": 187
+  }
+]

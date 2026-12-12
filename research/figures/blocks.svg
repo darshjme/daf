@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 264">
+<title>Parent time divided by revised time for each matched block</title>
+<g font-family="Arial, Liberation Sans, sans-serif" font-size="15">
+<text x="0" y="18" text-anchor="start" fill="#152e48" font-weight="bold" font-size="15">Tasks</text>
+<circle cx="112" cy="13" r="4" fill="#00786c"/>
+<text x="124" y="18" text-anchor="start" fill="#445c70" font-weight="normal" font-size="15">One block</text>
+<path d="M236,5 L236,21" stroke="#b54a20" stroke-width="3"/>
+<text x="248" y="18" text-anchor="start" fill="#445c70" font-weight="normal" font-size="15">Median of six</text>
+<text x="698" y="18" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">Parent / revised</text>
+<path d="M77,35 L77,231" stroke="#445c70" stroke-width="1"/>
+<text x="77" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">1×</text>
+<path d="M161,35 L161,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="161" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">2×</text>
+<path d="M245,35 L245,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="245" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">3×</text>
+<path d="M329,35 L329,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="329" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">4×</text>
+<path d="M413,35 L413,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="413" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">5×</text>
+<path d="M497,35 L497,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="497" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">6×</text>
+<path d="M581,35 L581,231" stroke="#d3e0e5" stroke-width="1"/>
+<text x="581" y="255" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">7×</text>
+<text x="43" y="64" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">10</text>
+<path d="M77,59 L581,59" stroke="#d3e0e5" stroke-width="1"/>
+<circle cx="93.23" cy="44" r="3" fill="#00786c"/>
+<circle cx="86.17" cy="50" r="3" fill="#00786c"/>
+<circle cx="103.03" cy="56" r="3" fill="#00786c"/>
+<circle cx="97.74" cy="62" r="3" fill="#00786c"/>
+<circle cx="78.07" cy="68" r="3" fill="#00786c"/>
+<circle cx="89.53" cy="74" r="3" fill="#00786c"/>
+<path d="M91.38,40 L91.38,78" stroke="#b54a20" stroke-width="2"/>
+<text x="698" y="64" text-anchor="end" fill="#152e48" font-weight="bold" font-size="17">1.171×</text>
+<text x="43" y="113" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">50</text>
+<path d="M77,108 L581,108" stroke="#d3e0e5" stroke-width="1"/>
+<circle cx="135.5" cy="93" r="3" fill="#00786c"/>
+<circle cx="146.53" cy="99" r="3" fill="#00786c"/>
+<circle cx="153.2" cy="105" r="3" fill="#00786c"/>
+<circle cx="128.25" cy="111" r="3" fill="#00786c"/>
+<circle cx="131.73" cy="117" r="3" fill="#00786c"/>
+<circle cx="134.29" cy="123" r="3" fill="#00786c"/>
+<path d="M134.9,89 L134.9,127" stroke="#b54a20" stroke-width="2"/>
+<text x="698" y="113" text-anchor="end" fill="#152e48" font-weight="bold" font-size="17">1.689×</text>
+<text x="43" y="162" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">100</text>
+<path d="M77,157 L581,157" stroke="#d3e0e5" stroke-width="1"/>
+<circle cx="234.57" cy="142" r="3" fill="#00786c"/>
+<circle cx="231.02" cy="148" r="3" fill="#00786c"/>
+<circle cx="258.67" cy="154" r="3" fill="#00786c"/>
+<circle cx="243.21" cy="160" r="3" fill="#00786c"/>
+<circle cx="220.01" cy="166" r="3" fill="#00786c"/>
+<circle cx="230.63" cy="172" r="3" fill="#00786c"/>
+<path d="M232.8,138 L232.8,176" stroke="#b54a20" stroke-width="2"/>
+<text x="698" y="162" text-anchor="end" fill="#152e48" font-weight="bold" font-size="17">2.855×</text>
+<text x="43" y="211" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">200</text>
+<path d="M77,206 L581,206" stroke="#d3e0e5" stroke-width="1"/>
+<circle cx="445.34" cy="191" r="3" fill="#00786c"/>
+<circle cx="493.34" cy="197" r="3" fill="#00786c"/>
+<circle cx="545.31" cy="203" r="3" fill="#00786c"/>
+<circle cx="493.5" cy="209" r="3" fill="#00786c"/>
+<circle cx="488.16" cy="215" r="3" fill="#00786c"/>
+<circle cx="482.66" cy="221" r="3" fill="#00786c"/>
+<path d="M490.75,187 L490.75,225" stroke="#b54a20" stroke-width="2"/>
+<text x="698" y="211" text-anchor="end" fill="#152e48" font-weight="bold" font-size="17">5.926×</text>
+</g>
+</svg>

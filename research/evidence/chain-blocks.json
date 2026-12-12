@@ -1,0 +1,2129 @@
+{
+  "schema": "daf.chain_blocks.v1",
+  "started": "2026-12-12T05:23:56+05:30",
+  "system": {
+    "os": "Darwin",
+    "version": "26.6.2",
+    "machine": "arm64",
+    "processor": "Apple M1 Max",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09) (Homebrew)",
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05) (Homebrew)"
+  },
+  "executable_sha256": {
+    "parent": "bef790a94dbd4fd2e9e3be50f9e7e7b33d03065893e0ccf9f66371db4295d6e8",
+    "revised": "1141fb20552909a6a1c00ebc21614934dbd16a275ec73e52d5d0bc5bb448e00a"
+  },
+  "source_sha256": {
+    "Cargo.lock": "925636776414a3009c713f3785f6dfd2523bfe74d25e71d98d443c692396893f",
+    "Cargo.toml": "1282ce14c87286e11233b7865d567c0165cd1392b20e323092157d4ceaef526d",
+    "benchmarks/src/lib.rs": "70e8d65976b80128893970d0a5c29c54342e3134d6e32a9eb76bceab1a5be135",
+    "benchmarks/examples/chain_scaling.rs": "b231f8aa14c1d4267067055d2ea25fd99b3a7b883a30606b8c90cf56e98dfcc2"
+  },
+  "implementation_sha256": {
+    "parent": {
+      "crates/daf-graph/src/executor.rs": "a6f9b51061464b36867fa02f2e8de3e504a0743b37a750616ffbfa74f53eae74",
+      "crates/daf-graph/src/scheduler.rs": "0fec719de83d336896ea7d205a5bcdc21f89940a2bb9ceb6eca38d6502984769"
+    },
+    "revised": {
+      "crates/daf-graph/src/executor.rs": "4d463b16b3550db7542c243995108721d15247814f1db62e9a50e4f403baeae7",
+      "crates/daf-graph/src/scheduler.rs": "9730b9105a64c847943c0c039259dd88ba6325200beea1614023e3220560764d"
+    }
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "runs": [
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 5065541,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22472625,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 202542,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1411250,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 23146541,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 172667,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1651834,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 5222667,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 248917,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1400083,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 5158083,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22160541,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1580416,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5074083,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 22719542,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 240583,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 4973125,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 23460417,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 217125,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1453459,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 23047834,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 233875,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1979917,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 5433292,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 155750,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1255208,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 5251625,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 22798166,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1719208,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 5517083,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 23064084,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 196875,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 7144375,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 15935000,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 521500,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1936542,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 10001208,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 354666,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 2121917,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 2307417,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 131667,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 833875,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1788208,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 3990375,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 724958,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1698083,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3870291,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 198000,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1821375,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 4267917,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 153709,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 925625,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 4245708,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 146125,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 862792,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1722167,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 136833,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 975666,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1869125,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3667042,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 805917,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1782333,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4289708,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 329917,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "runs": [
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 1938917,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3404166,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 160000,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 826667,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 4121959,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 159208,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 822959,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1698583,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 210167,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 908625,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1832333,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 3890792,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 893667,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 2076500,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3974084,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 160458,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1541292,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3793292,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 200417,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 937041,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3620000,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 196833,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 864125,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1823291,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 147167,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1008000,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1753584,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3919125,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 979375,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1880833,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4147875,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 148333,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 5069959,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22934917,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 246375,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1446250,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 23274792,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 176875,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1732750,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 5331542,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 163541,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1607958,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 5648791,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22904041,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1686166,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5142334,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 54913917,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 178583,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 12742834,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 23244625,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 229333,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1312750,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 22586125,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 163792,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1202833,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 4983583,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 231291,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1698125,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 5216209,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 24171459,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1962292,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4957875,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 23597625,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 176292,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "runs": [
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 5008834,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22729000,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 215250,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1476375,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 24030083,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 197917,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1358958,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 5320875,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 172833,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1819417,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 5137667,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22494958,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1477709,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5035625,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 23329917,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 217125,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5223291,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 22352750,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 206209,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1459833,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 22400375,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 247500,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1305209,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 5151541,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 202625,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1385042,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 4815500,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 22036292,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1940750,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4910000,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 22917916,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 187250,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 1611208,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3495417,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 184750,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 778250,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3248000,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 143458,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 769334,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1540333,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 156375,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 666166,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1499417,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 3561834,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 770208,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1470042,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3265000,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 140167,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1620500,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3382667,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 137209,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 687167,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3252125,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 155750,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 854917,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1700625,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 180959,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 757083,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1605416,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3738250,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 869875,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1780000,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 3741583,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 169875,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "runs": [
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 1984791,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 4151334,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 194958,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1148292,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 4322000,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 191417,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 967958,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1720042,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 131167,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 902333,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1755292,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 3748542,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 984833,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1581000,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3654416,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 156042,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1992542,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3997458,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 164125,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 838041,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3525167,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 139042,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 834166,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1644583,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 142250,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 714583,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1541875,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3268750,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 823584,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1586583,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 3228625,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 139750,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 5000583,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 21556458,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 148958,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1383167,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 21774084,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 204042,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1351083,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 5021542,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 165083,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1419000,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 4710041,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22259167,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1267250,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 4888333,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 22082083,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 173125,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 4675375,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 21811000,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 198833,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1315834,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 22497958,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 247916,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1604916,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 5086625,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 144875,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1511458,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 5161375,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 22353500,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1596125,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 5299959,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 22026791,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 220333,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    },
+    {
+      "block": 5,
+      "runs": [
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 4816500,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22293875,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 222000,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1404625,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 21752625,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 194250,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1411667,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 4662375,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 186875,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1358667,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 4693125,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22261041,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1301334,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 4852583,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 21825209,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 164583,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 4968083,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 22043167,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 159000,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1290459,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 21702792,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 153083,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1354875,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 4927500,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 162958,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1423542,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 4794250,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 22283208,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1587167,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4937833,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 22873084,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 165625,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 1690000,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3784042,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 256917,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 796250,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3704084,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 182167,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 916334,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1836958,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 156167,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 819708,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1692708,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 3747667,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 757583,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1896583,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3825750,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 159959,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1699459,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3512667,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 151500,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 853500,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3768125,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 164125,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 879208,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1867959,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 163667,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 770791,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1740833,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3902292,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 888708,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1884292,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 3619750,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 162375,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    },
+    {
+      "block": 6,
+      "runs": [
+        {
+          "version": "revised",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 1825209,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3893792,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 196834,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 928500,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 3566208,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 169666,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 757875,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1806459,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 155917,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 915500,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1785625,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 4007875,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 768583,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1684500,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 3414042,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 139209,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 1436125,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 4181167,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 156583,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 875167,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 3878250,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 261125,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 888417,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1713458,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 162125,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 930000,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1930750,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 3959375,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 894959,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 1863958,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 3862917,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 185958,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        },
+        {
+          "version": "parent",
+          "data": {
+            "cap": 4,
+            "rounds": 8,
+            "runtime": "tokio_current_thread",
+            "samples": [
+              {
+                "elapsed_ns": 5156708,
+                "nodes": 100,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22729375,
+                "nodes": 200,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 187875,
+                "nodes": 10,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 1510917,
+                "nodes": 50,
+                "round": 1
+              },
+              {
+                "elapsed_ns": 22467708,
+                "nodes": 200,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 188333,
+                "nodes": 10,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 1463042,
+                "nodes": 50,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 5047542,
+                "nodes": 100,
+                "round": 2
+              },
+              {
+                "elapsed_ns": 192958,
+                "nodes": 10,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1468083,
+                "nodes": 50,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 4890167,
+                "nodes": 100,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 22899042,
+                "nodes": 200,
+                "round": 3
+              },
+              {
+                "elapsed_ns": 1585750,
+                "nodes": 50,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5145625,
+                "nodes": 100,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 22258000,
+                "nodes": 200,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 182292,
+                "nodes": 10,
+                "round": 4
+              },
+              {
+                "elapsed_ns": 5286667,
+                "nodes": 100,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 23516417,
+                "nodes": 200,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 193167,
+                "nodes": 10,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 1606917,
+                "nodes": 50,
+                "round": 5
+              },
+              {
+                "elapsed_ns": 23200792,
+                "nodes": 200,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 177833,
+                "nodes": 10,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 1488834,
+                "nodes": 50,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 5114375,
+                "nodes": 100,
+                "round": 6
+              },
+              {
+                "elapsed_ns": 236416,
+                "nodes": 10,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1702958,
+                "nodes": 50,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 4905833,
+                "nodes": 100,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 22576375,
+                "nodes": 200,
+                "round": 7
+              },
+              {
+                "elapsed_ns": 1457458,
+                "nodes": 50,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 4789917,
+                "nodes": 100,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 22198375,
+                "nodes": 200,
+                "round": 8
+              },
+              {
+                "elapsed_ns": 207250,
+                "nodes": 10,
+                "round": 8
+              }
+            ],
+            "schema": "daf.chain_scaling.v1",
+            "warmups": 2
+          }
+        }
+      ]
+    }
+  ],
+  "finished": "2026-12-12T05:23:59+05:30"
+}

@@ -1,0 +1,5098 @@
+{
+  "rows": [
+    {
+      "budget": 512,
+      "candidates": 9,
+      "daf": {
+        "bytes": 349,
+        "score": 9,
+        "selected": [
+          "go.rows-error"
+        ]
+      },
+      "greedy": {
+        "bytes": 349,
+        "score": 9,
+        "selected": [
+          "go.rows-error"
+        ]
+      },
+      "oracle_score": 9,
+      "role": "correctness",
+      "sha256": "777715edc1757e32f4c9b13ae3348a2dda316d6ebebea1287ed6c42212583ca9",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 768,
+      "candidates": 9,
+      "daf": {
+        "bytes": 655,
+        "score": 17,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close"
+        ]
+      },
+      "greedy": {
+        "bytes": 655,
+        "score": 17,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close"
+        ]
+      },
+      "oracle_score": 17,
+      "role": "correctness",
+      "sha256": "9a1404aeefee75414b7b56ff94e3d9c606938ca6a5c4c5521443a0420c2c7f44",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1024,
+      "candidates": 9,
+      "daf": {
+        "bytes": 927,
+        "score": 24,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit"
+        ]
+      },
+      "greedy": {
+        "bytes": 927,
+        "score": 24,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit"
+        ]
+      },
+      "oracle_score": 24,
+      "role": "correctness",
+      "sha256": "86350c476c5f7e977dbdb41cd69e0d3bca3c8991a369c5d18d5aa6876421fd49",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1280,
+      "candidates": 9,
+      "daf": {
+        "bytes": 1196,
+        "score": 30,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction"
+        ]
+      },
+      "greedy": {
+        "bytes": 1196,
+        "score": 30,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction"
+        ]
+      },
+      "oracle_score": 30,
+      "role": "correctness",
+      "sha256": "b9442be8a010d06ea39bb9c202ac183da5e26719814ddd2f6fd85b9603a71887",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1536,
+      "candidates": 9,
+      "daf": {
+        "bytes": 1475,
+        "score": 35,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique"
+        ]
+      },
+      "greedy": {
+        "bytes": 1475,
+        "score": 35,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique"
+        ]
+      },
+      "oracle_score": 35,
+      "role": "correctness",
+      "sha256": "dc747fe727bd6c159bcb0e22a979e97e5d9874c51651df02320f24d47e5d9ebe",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1792,
+      "candidates": 9,
+      "daf": {
+        "bytes": 1749,
+        "score": 39,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation"
+        ]
+      },
+      "greedy": {
+        "bytes": 1749,
+        "score": 39,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation"
+        ]
+      },
+      "oracle_score": 39,
+      "role": "correctness",
+      "sha256": "1b651df74d6d475e64426cf119db7069f3cc5653b11ad75f13a63968a08c7056",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2048,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2009,
+        "score": 42,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock"
+        ]
+      },
+      "greedy": {
+        "bytes": 2009,
+        "score": 42,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock"
+        ]
+      },
+      "oracle_score": 42,
+      "role": "correctness",
+      "sha256": "b500f053b8a6ccb4edadb6b718c0a6a4266b3882ce500d686aeee99b8203004d",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2304,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2284,
+        "score": 44,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter"
+        ]
+      },
+      "greedy": {
+        "bytes": 2284,
+        "score": 44,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter"
+        ]
+      },
+      "oracle_score": 44,
+      "role": "correctness",
+      "sha256": "0f924ff13c1b146a8b15b30eb4771d4e1914cf90f177ac471aefc514a1d6f3e6",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2560,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2816,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3072,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3328,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3584,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3840,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 4096,
+      "candidates": 9,
+      "daf": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2534,
+        "score": 45,
+        "selected": [
+          "go.rows-error",
+          "java.jdbc-close",
+          "mysql.implicit-commit",
+          "node.pg-transaction",
+          "postgres.null-unique",
+          "python.cancellation",
+          "rust.blocking-lock",
+          "sql.null-filter",
+          "sqlite.foreign-keys"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "7d533c890d06c639e30fe1ec4b4a58c282afaadfff9e5a113eddf745cced5ae1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 512,
+      "candidates": 6,
+      "daf": {
+        "bytes": 371,
+        "score": 6,
+        "selected": [
+          "go.query-args"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 6,
+        "selected": [
+          "go.query-args"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "668ccee8b7dc38c12c9c559d3a33b9f884cdd95532bd19c45187bad8c95110d1",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 768,
+      "candidates": 6,
+      "daf": {
+        "bytes": 647,
+        "score": 11,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse"
+        ]
+      },
+      "greedy": {
+        "bytes": 647,
+        "score": 11,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse"
+        ]
+      },
+      "oracle_score": 11,
+      "role": "security",
+      "sha256": "a34a0af4abac3f4cc5ed231308d7afc21301798c84fd6700a6f1cf4f3504bf50",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1024,
+      "candidates": 6,
+      "daf": {
+        "bytes": 913,
+        "score": 15,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers"
+        ]
+      },
+      "greedy": {
+        "bytes": 913,
+        "score": 15,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers"
+        ]
+      },
+      "oracle_score": 15,
+      "role": "security",
+      "sha256": "e21515ce856c000d8a8592b5e1cc2b8f2217a6595940ad37838915bc0638af53",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1280,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1233,
+        "score": 18,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy"
+        ]
+      },
+      "greedy": {
+        "bytes": 1233,
+        "score": 18,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy"
+        ]
+      },
+      "oracle_score": 18,
+      "role": "security",
+      "sha256": "daf7a3a74f4a92c5be26ad1ea1f109a54957cb784d066cb20a61ea878a5391fc",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1536,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1509,
+        "score": 20,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params"
+        ]
+      },
+      "greedy": {
+        "bytes": 1509,
+        "score": 20,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params"
+        ]
+      },
+      "oracle_score": 20,
+      "role": "security",
+      "sha256": "746c1a621761e96c227ede87d6cd14a7ef3d413b44b9a6bd0792369866337a04",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 1792,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2048,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2304,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2560,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 2816,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3072,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3328,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3584,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 3840,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 4096,
+      "candidates": 6,
+      "daf": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "greedy": {
+        "bytes": 1772,
+        "score": 21,
+        "selected": [
+          "go.query-args",
+          "java.jdbc-reuse",
+          "node.pg-identifiers",
+          "postgres.row-policy",
+          "python.django-params",
+          "rust.sqlx-bind"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "33b00d73820a811ef32d56eb988ba29060a93a17ec429df5d369684def09257e",
+      "workload": "knowledge"
+    },
+    {
+      "budget": 512,
+      "candidates": 8,
+      "daf": {
+        "bytes": 427,
+        "score": 8,
+        "selected": [
+          "agriculture.yield-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 427,
+        "score": 8,
+        "selected": [
+          "agriculture.yield-units"
+        ]
+      },
+      "oracle_score": 8,
+      "role": "correctness",
+      "sha256": "0290485a4bc28ab349252f6c2a76c4cf54d1fde383fb17179fe4b1dd6116ebfa",
+      "workload": "life"
+    },
+    {
+      "budget": 768,
+      "candidates": 8,
+      "daf": {
+        "bytes": 711,
+        "score": 15,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count"
+        ]
+      },
+      "greedy": {
+        "bytes": 711,
+        "score": 15,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count"
+        ]
+      },
+      "oracle_score": 15,
+      "role": "correctness",
+      "sha256": "c129d18434e09d4833cbb51c21af99b61ce27007e62a30af9a0656d99db61338",
+      "workload": "life"
+    },
+    {
+      "budget": 1024,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1022,
+        "score": 21,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names"
+        ]
+      },
+      "greedy": {
+        "bytes": 1022,
+        "score": 21,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "correctness",
+      "sha256": "abaea37ab0f0bc15df83031bcfa00b10f82313e7d91756bd11cc96afaf190851",
+      "workload": "life"
+    },
+    {
+      "budget": 1280,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1022,
+        "score": 21,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names"
+        ]
+      },
+      "greedy": {
+        "bytes": 1022,
+        "score": 21,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "correctness",
+      "sha256": "abaea37ab0f0bc15df83031bcfa00b10f82313e7d91756bd11cc96afaf190851",
+      "workload": "life"
+    },
+    {
+      "budget": 1536,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1332,
+        "score": 26,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage"
+        ]
+      },
+      "greedy": {
+        "bytes": 1332,
+        "score": 26,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage"
+        ]
+      },
+      "oracle_score": 26,
+      "role": "correctness",
+      "sha256": "40b1e2638ee901142b0d4687db4075b32da78242393957173c080ea09dfe235d",
+      "workload": "life"
+    },
+    {
+      "budget": 1792,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1646,
+        "score": 30,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty"
+        ]
+      },
+      "greedy": {
+        "bytes": 1646,
+        "score": 30,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty"
+        ]
+      },
+      "oracle_score": 30,
+      "role": "correctness",
+      "sha256": "778b66abeb4e1d22ebd80d84537b3a8c937b751fce2c8f52c2c5452fab0758ae",
+      "workload": "life"
+    },
+    {
+      "budget": 2048,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1946,
+        "score": 33,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision"
+        ]
+      },
+      "greedy": {
+        "bytes": 1946,
+        "score": 33,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision"
+        ]
+      },
+      "oracle_score": 33,
+      "role": "correctness",
+      "sha256": "420bfd61d34ba6324668ec8b76ce22c435a37dfaef6d5c78de93eecfe295dc33",
+      "workload": "life"
+    },
+    {
+      "budget": 2304,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2264,
+        "score": 35,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label"
+        ]
+      },
+      "greedy": {
+        "bytes": 2264,
+        "score": 35,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label"
+        ]
+      },
+      "oracle_score": 35,
+      "role": "correctness",
+      "sha256": "37f785ad30096652a8f96fc4e46ace313ef6f01d963f2356e85f6258a3a56d94",
+      "workload": "life"
+    },
+    {
+      "budget": 2560,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 2816,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 3072,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 3328,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 3584,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 3840,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 4096,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "greedy": {
+        "bytes": 2544,
+        "score": 36,
+        "selected": [
+          "agriculture.yield-units",
+          "biologics.approval-count",
+          "botany.ambiguous-names",
+          "dermatology.population-coverage",
+          "horticulture.zone-uncertainty",
+          "microbiology.taxonomy-revision",
+          "ophthalmology.eye-label",
+          "physiology.signal-units"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "758c96c47d7e6d1350b5890d5096ccf2da793f273378725a1d887de4f0b19dd0",
+      "workload": "life"
+    },
+    {
+      "budget": 512,
+      "candidates": 8,
+      "daf": {
+        "bytes": 452,
+        "score": 8,
+        "selected": [
+          "agriculture.suppressed-cells"
+        ]
+      },
+      "greedy": {
+        "bytes": 452,
+        "score": 8,
+        "selected": [
+          "agriculture.suppressed-cells"
+        ]
+      },
+      "oracle_score": 8,
+      "role": "security",
+      "sha256": "8fe385b757d9c2dd227c5beb50f76dc03028cd7dd10d49053b1992a1cfd62048",
+      "workload": "life"
+    },
+    {
+      "budget": 768,
+      "candidates": 8,
+      "daf": {
+        "bytes": 735,
+        "score": 15,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity"
+        ]
+      },
+      "greedy": {
+        "bytes": 735,
+        "score": 15,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity"
+        ]
+      },
+      "oracle_score": 15,
+      "role": "security",
+      "sha256": "dbaafab62400148dc4dcf0b9caaaaf09256a23daf6e14d85f3f6b523ba6272a9",
+      "workload": "life"
+    },
+    {
+      "budget": 1024,
+      "candidates": 8,
+      "daf": {
+        "bytes": 735,
+        "score": 15,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity"
+        ]
+      },
+      "greedy": {
+        "bytes": 735,
+        "score": 15,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity"
+        ]
+      },
+      "oracle_score": 15,
+      "role": "security",
+      "sha256": "dbaafab62400148dc4dcf0b9caaaaf09256a23daf6e14d85f3f6b523ba6272a9",
+      "workload": "life"
+    },
+    {
+      "budget": 1280,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1035,
+        "score": 21,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality"
+        ]
+      },
+      "greedy": {
+        "bytes": 1035,
+        "score": 21,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "security",
+      "sha256": "40bf2005fad4875705c4e1436da359ce474cb93f6d0cd66d5887249ec22e384c",
+      "workload": "life"
+    },
+    {
+      "budget": 1536,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1363,
+        "score": 26,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy"
+        ]
+      },
+      "greedy": {
+        "bytes": 1363,
+        "score": 26,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy"
+        ]
+      },
+      "oracle_score": 26,
+      "role": "security",
+      "sha256": "3c418b8e0f8e336a529a53367f213f45a8d8ea6906f3b571a5018054b77242b8",
+      "workload": "life"
+    },
+    {
+      "budget": 1792,
+      "candidates": 8,
+      "daf": {
+        "bytes": 1740,
+        "score": 30,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure"
+        ]
+      },
+      "greedy": {
+        "bytes": 1740,
+        "score": 30,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure"
+        ]
+      },
+      "oracle_score": 30,
+      "role": "security",
+      "sha256": "f135e949dac02418b6b088fadea66c4846d120c2f758bcf88de9652d0284c369",
+      "workload": "life"
+    },
+    {
+      "budget": 2048,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2039,
+        "score": 32,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "ophthalmology.image-privacy"
+        ]
+      },
+      "greedy": {
+        "bytes": 2039,
+        "score": 32,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "ophthalmology.image-privacy"
+        ]
+      },
+      "oracle_score": 32,
+      "role": "security",
+      "sha256": "4bd8df6f7d3a5926fa5bb025e302f29dd6b0da69450439aa1c4c793dadf4f7bd",
+      "workload": "life"
+    },
+    {
+      "budget": 2304,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2066,
+        "score": 33,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy"
+        ]
+      },
+      "greedy": {
+        "bytes": 2066,
+        "score": 33,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy"
+        ]
+      },
+      "oracle_score": 33,
+      "role": "security",
+      "sha256": "d23ea320664ace3edc9044f74882cae93505bbc89d211aa200771994061450bf",
+      "workload": "life"
+    },
+    {
+      "budget": 2560,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2365,
+        "score": 35,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy"
+        ]
+      },
+      "greedy": {
+        "bytes": 2365,
+        "score": 35,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy"
+        ]
+      },
+      "oracle_score": 35,
+      "role": "security",
+      "sha256": "d817fcf70680625e500a54416a402648942c2173cdc4dab7b6456c223472e2f0",
+      "workload": "life"
+    },
+    {
+      "budget": 2816,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 3072,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 3328,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 3584,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 3840,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 4096,
+      "candidates": 8,
+      "daf": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "greedy": {
+        "bytes": 2660,
+        "score": 36,
+        "selected": [
+          "agriculture.suppressed-cells",
+          "biologics.source-integrity",
+          "botany.sensitive-locality",
+          "dermatology.photo-privacy",
+          "horticulture.sales-disclosure",
+          "microbiology.record-privacy",
+          "ophthalmology.image-privacy",
+          "physiology.restricted-export"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "security",
+      "sha256": "ad820673a958b43c1e870911b3a2fec430fb3d3d4536f7536d4e2b6eaa936bf0",
+      "workload": "life"
+    },
+    {
+      "budget": 512,
+      "candidates": 7,
+      "daf": {
+        "bytes": 347,
+        "score": 7,
+        "selected": [
+          "business.handoff"
+        ]
+      },
+      "greedy": {
+        "bytes": 347,
+        "score": 7,
+        "selected": [
+          "business.handoff"
+        ]
+      },
+      "oracle_score": 7,
+      "role": "correctness",
+      "sha256": "455739792584dd0393747bc6724b31c9ed8aa203c65c5b2f203370808bc2fe8f",
+      "workload": "practice"
+    },
+    {
+      "budget": 768,
+      "candidates": 7,
+      "daf": {
+        "bytes": 622,
+        "score": 13,
+        "selected": [
+          "business.handoff",
+          "business.replay"
+        ]
+      },
+      "greedy": {
+        "bytes": 622,
+        "score": 13,
+        "selected": [
+          "business.handoff",
+          "business.replay"
+        ]
+      },
+      "oracle_score": 13,
+      "role": "correctness",
+      "sha256": "7f658c8ba70ad16d8a27435cc4f029d56f04da6b28c966d24050dea889e72018",
+      "workload": "practice"
+    },
+    {
+      "budget": 1024,
+      "candidates": 7,
+      "daf": {
+        "bytes": 884,
+        "score": 18,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus"
+        ]
+      },
+      "greedy": {
+        "bytes": 884,
+        "score": 18,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus"
+        ]
+      },
+      "oracle_score": 18,
+      "role": "correctness",
+      "sha256": "658db70322f60bca32f588a51f94337d6adaeb403e4ab2e06c5703da8212ff48",
+      "workload": "practice"
+    },
+    {
+      "budget": 1280,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1116,
+        "score": 22,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery"
+        ]
+      },
+      "greedy": {
+        "bytes": 1116,
+        "score": 22,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery"
+        ]
+      },
+      "oracle_score": 22,
+      "role": "correctness",
+      "sha256": "7edc7b6c28c72485d84ae4471b65d57d2287674d8ea549d5e9073b7d42a12730",
+      "workload": "practice"
+    },
+    {
+      "budget": 1536,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1416,
+        "score": 25,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow"
+        ]
+      },
+      "greedy": {
+        "bytes": 1416,
+        "score": 25,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow"
+        ]
+      },
+      "oracle_score": 25,
+      "role": "correctness",
+      "sha256": "e3560ed25fc768841c4a49ee27b57b7d33ed89f930c56b236cb043f8f896d6ca",
+      "workload": "practice"
+    },
+    {
+      "budget": 1792,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1687,
+        "score": 27,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts"
+        ]
+      },
+      "greedy": {
+        "bytes": 1687,
+        "score": 27,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts"
+        ]
+      },
+      "oracle_score": 27,
+      "role": "correctness",
+      "sha256": "10ae2a6f0edea2f5fb01f037222e08779ec02b6a2d98b354654b2754c11e26b7",
+      "workload": "practice"
+    },
+    {
+      "budget": 2048,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 2304,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 2560,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 2816,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 3072,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 3328,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 3584,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 3840,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 4096,
+      "candidates": 7,
+      "daf": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "greedy": {
+        "bytes": 1925,
+        "score": 28,
+        "selected": [
+          "business.handoff",
+          "business.replay",
+          "design.focus",
+          "design.recovery",
+          "design.reflow",
+          "editing.facts",
+          "editing.timeline"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "726b1f69e952adb04b399cd5ce4a76c04d617e6f7a21ff7b8d02357204ccd455",
+      "workload": "practice"
+    },
+    {
+      "budget": 512,
+      "candidates": 3,
+      "daf": {
+        "bytes": 337,
+        "score": 3,
+        "selected": [
+          "business.approval"
+        ]
+      },
+      "greedy": {
+        "bytes": 337,
+        "score": 3,
+        "selected": [
+          "business.approval"
+        ]
+      },
+      "oracle_score": 3,
+      "role": "security",
+      "sha256": "cb6039c6e2f3050270ef1ccb61b21b30594d3af50e2e356dcd3d27fe33b318b6",
+      "workload": "practice"
+    },
+    {
+      "budget": 768,
+      "candidates": 3,
+      "daf": {
+        "bytes": 574,
+        "score": 5,
+        "selected": [
+          "business.approval",
+          "design.masking"
+        ]
+      },
+      "greedy": {
+        "bytes": 574,
+        "score": 5,
+        "selected": [
+          "business.approval",
+          "design.masking"
+        ]
+      },
+      "oracle_score": 5,
+      "role": "security",
+      "sha256": "9b72f6c53b4c02c968c368992459845ceac1b6ec5e5cc643c8085085a5ecfde4",
+      "workload": "practice"
+    },
+    {
+      "budget": 1024,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 1280,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 1536,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 1792,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 2048,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 2304,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 2560,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 2816,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 3072,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 3328,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 3584,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 3840,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 4096,
+      "candidates": 3,
+      "daf": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "greedy": {
+        "bytes": 815,
+        "score": 6,
+        "selected": [
+          "business.approval",
+          "design.masking",
+          "editing.release"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "d2d95ad55b931a8034b84a525586d5e41110a1ee3336a2c8e0a219b94c59de08",
+      "workload": "practice"
+    },
+    {
+      "budget": 512,
+      "candidates": 11,
+      "daf": {
+        "bytes": 421,
+        "score": 11,
+        "selected": [
+          "astrophysics.observation-time"
+        ]
+      },
+      "greedy": {
+        "bytes": 421,
+        "score": 11,
+        "selected": [
+          "astrophysics.observation-time"
+        ]
+      },
+      "oracle_score": 11,
+      "role": "correctness",
+      "sha256": "0425b8c1ed7ee29385b59c647bea049f0ced8fae6ce3274b8d4a26416ad91429",
+      "workload": "science"
+    },
+    {
+      "budget": 768,
+      "candidates": 11,
+      "daf": {
+        "bytes": 749,
+        "score": 21,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time"
+        ]
+      },
+      "greedy": {
+        "bytes": 749,
+        "score": 21,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time"
+        ]
+      },
+      "oracle_score": 21,
+      "role": "correctness",
+      "sha256": "e54153e85e360eebff682ae3f33594ea0c380652e8049303c3a1d50b254a9524",
+      "workload": "science"
+    },
+    {
+      "budget": 1024,
+      "candidates": 11,
+      "daf": {
+        "bytes": 1023,
+        "score": 28,
+        "selected": [
+          "astrophysics.observation-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain"
+        ]
+      },
+      "greedy": {
+        "bytes": 749,
+        "score": 21,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time"
+        ]
+      },
+      "oracle_score": 28,
+      "role": "correctness",
+      "sha256": "117ff8a38ac2ac72cd6e83e971ea58f7bfc1487cae967446ff3a1c86ae048a05",
+      "workload": "science"
+    },
+    {
+      "budget": 1280,
+      "candidates": 11,
+      "daf": {
+        "bytes": 1025,
+        "score": 30,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality"
+        ]
+      },
+      "greedy": {
+        "bytes": 1025,
+        "score": 30,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality"
+        ]
+      },
+      "oracle_score": 30,
+      "role": "correctness",
+      "sha256": "4da0477b431a74a225fa849b821c2020f8095872b96aa80fe39d141bc9888853",
+      "workload": "science"
+    },
+    {
+      "budget": 1536,
+      "candidates": 11,
+      "daf": {
+        "bytes": 1351,
+        "score": 38,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain"
+        ]
+      },
+      "greedy": {
+        "bytes": 1351,
+        "score": 38,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain"
+        ]
+      },
+      "oracle_score": 38,
+      "role": "correctness",
+      "sha256": "0e2e1fd68cb279013f148102515af116d949a89f84638f0488789a1cebbf4d05",
+      "workload": "science"
+    },
+    {
+      "budget": 1792,
+      "candidates": 11,
+      "daf": {
+        "bytes": 1647,
+        "score": 45,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis"
+        ]
+      },
+      "greedy": {
+        "bytes": 1647,
+        "score": 45,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis"
+        ]
+      },
+      "oracle_score": 45,
+      "role": "correctness",
+      "sha256": "564b57038ca494104c36aaf3e60c6172b5206c97ceb4257c8b68be8b793f30a0",
+      "workload": "science"
+    },
+    {
+      "budget": 2048,
+      "candidates": 11,
+      "daf": {
+        "bytes": 1978,
+        "score": 51,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure"
+        ]
+      },
+      "greedy": {
+        "bytes": 1978,
+        "score": 51,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure"
+        ]
+      },
+      "oracle_score": 51,
+      "role": "correctness",
+      "sha256": "77775c302f23ef5890de8727b32e507f3d52ecd0507c7c188bb13dec79554944",
+      "workload": "science"
+    },
+    {
+      "budget": 2304,
+      "candidates": 11,
+      "daf": {
+        "bytes": 2291,
+        "score": 56,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling"
+        ]
+      },
+      "greedy": {
+        "bytes": 2291,
+        "score": 56,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling"
+        ]
+      },
+      "oracle_score": 56,
+      "role": "correctness",
+      "sha256": "4bf34734fa24304c75499a080821171033374ef326fd503dc9a4f9feb1aef425",
+      "workload": "science"
+    },
+    {
+      "budget": 2560,
+      "candidates": 11,
+      "daf": {
+        "bytes": 2291,
+        "score": 56,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling"
+        ]
+      },
+      "greedy": {
+        "bytes": 2291,
+        "score": 56,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling"
+        ]
+      },
+      "oracle_score": 56,
+      "role": "correctness",
+      "sha256": "4bf34734fa24304c75499a080821171033374ef326fd503dc9a4f9feb1aef425",
+      "workload": "science"
+    },
+    {
+      "budget": 2816,
+      "candidates": 11,
+      "daf": {
+        "bytes": 2582,
+        "score": 60,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance"
+        ]
+      },
+      "greedy": {
+        "bytes": 2582,
+        "score": 60,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance"
+        ]
+      },
+      "oracle_score": 60,
+      "role": "correctness",
+      "sha256": "9edcb97c8a91f4090aac7b0b14f607a2604ea4007edfba0f4b25af09904cf253",
+      "workload": "science"
+    },
+    {
+      "budget": 3072,
+      "candidates": 11,
+      "daf": {
+        "bytes": 2930,
+        "score": 63,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames"
+        ]
+      },
+      "greedy": {
+        "bytes": 2930,
+        "score": 63,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames"
+        ]
+      },
+      "oracle_score": 63,
+      "role": "correctness",
+      "sha256": "08d54eb046a4fc3929bd1894297bc421e88320e583efdce520d583def611ce15",
+      "workload": "science"
+    },
+    {
+      "budget": 3328,
+      "candidates": 11,
+      "daf": {
+        "bytes": 3263,
+        "score": 65,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions"
+        ]
+      },
+      "greedy": {
+        "bytes": 3263,
+        "score": 65,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions"
+        ]
+      },
+      "oracle_score": 65,
+      "role": "correctness",
+      "sha256": "f5f5c8a5c1190a8472600c13a9a8563662c05466aab28b5922c711a0ee956500",
+      "workload": "science"
+    },
+    {
+      "budget": 3584,
+      "candidates": 11,
+      "daf": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "greedy": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "oracle_score": 66,
+      "role": "correctness",
+      "sha256": "5fe806b72d4d7279c75f01c1d72498595bec1870ba53f5d642aad478d9509a70",
+      "workload": "science"
+    },
+    {
+      "budget": 3840,
+      "candidates": 11,
+      "daf": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "greedy": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "oracle_score": 66,
+      "role": "correctness",
+      "sha256": "5fe806b72d4d7279c75f01c1d72498595bec1870ba53f5d642aad478d9509a70",
+      "workload": "science"
+    },
+    {
+      "budget": 4096,
+      "candidates": 11,
+      "daf": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "greedy": {
+        "bytes": 3579,
+        "score": 66,
+        "selected": [
+          "astrophysics.observation-time",
+          "bionics.marker-time",
+          "chemistry.molality",
+          "cryogenics.fit-domain",
+          "electronics.frequency-axis",
+          "fluid-mechanics.pressure",
+          "materials-science.cell-scaling",
+          "mathematics.tolerance",
+          "mechanics.euler-frames",
+          "metallurgy.phase-fractions",
+          "quantum-physics.bit-order"
+        ]
+      },
+      "oracle_score": 66,
+      "role": "correctness",
+      "sha256": "5fe806b72d4d7279c75f01c1d72498595bec1870ba53f5d642aad478d9509a70",
+      "workload": "science"
+    },
+    {
+      "budget": 512,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 768,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 1024,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 1280,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 1536,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 1792,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 2048,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 2304,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 2560,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 2816,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 3072,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 3328,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 3584,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 3840,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 4096,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "science"
+    },
+    {
+      "budget": 512,
+      "candidates": 13,
+      "daf": {
+        "bytes": 415,
+        "score": 13,
+        "selected": [
+          "ai.generation-budget"
+        ]
+      },
+      "greedy": {
+        "bytes": 415,
+        "score": 13,
+        "selected": [
+          "ai.generation-budget"
+        ]
+      },
+      "oracle_score": 13,
+      "role": "correctness",
+      "sha256": "c1d20ef435260b43b74fcd6e884db3827ab236268200ade36e92a1992d4ffad3",
+      "workload": "software-1"
+    },
+    {
+      "budget": 768,
+      "candidates": 13,
+      "daf": {
+        "bytes": 634,
+        "score": 25,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count"
+        ]
+      },
+      "greedy": {
+        "bytes": 634,
+        "score": 25,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count"
+        ]
+      },
+      "oracle_score": 25,
+      "role": "correctness",
+      "sha256": "8dd6dbd1c9f1655164859e9adbdbf6e8989e9e05ce359b98c4a37a99c48454f3",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1024,
+      "candidates": 13,
+      "daf": {
+        "bytes": 915,
+        "score": 36,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save"
+        ]
+      },
+      "greedy": {
+        "bytes": 915,
+        "score": 36,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save"
+        ]
+      },
+      "oracle_score": 36,
+      "role": "correctness",
+      "sha256": "6fc3294c129b9a6a155209a2388aa68d43457a21a87eabf978e07e057041af42",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1280,
+      "candidates": 13,
+      "daf": {
+        "bytes": 1208,
+        "score": 46,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership"
+        ]
+      },
+      "greedy": {
+        "bytes": 1208,
+        "score": 46,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership"
+        ]
+      },
+      "oracle_score": 46,
+      "role": "correctness",
+      "sha256": "fc83dbac2729c5b91229398771663569cc3e757047f1ee1792cd120f11ebd7ca",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1536,
+      "candidates": 13,
+      "daf": {
+        "bytes": 1456,
+        "score": 55,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect"
+        ]
+      },
+      "greedy": {
+        "bytes": 1456,
+        "score": 55,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect"
+        ]
+      },
+      "oracle_score": 55,
+      "role": "correctness",
+      "sha256": "5e01be42db3662447d300c13d15d651d93bc400ccf0293122598c37bc0e9e0fb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1792,
+      "candidates": 13,
+      "daf": {
+        "bytes": 1751,
+        "score": 63,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result"
+        ]
+      },
+      "greedy": {
+        "bytes": 1751,
+        "score": 63,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result"
+        ]
+      },
+      "oracle_score": 63,
+      "role": "correctness",
+      "sha256": "a30d89a3ae499fb4d66a0577b44acf6ef63e5556fc2d907baec7ba89a7fb9fbf",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2048,
+      "candidates": 13,
+      "daf": {
+        "bytes": 2031,
+        "score": 70,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog"
+        ]
+      },
+      "greedy": {
+        "bytes": 2031,
+        "score": 70,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog"
+        ]
+      },
+      "oracle_score": 70,
+      "role": "correctness",
+      "sha256": "f378ba97534e1b8945dcad81338ebc681fcf4306005b434af99425aacaf2fa18",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2304,
+      "candidates": 13,
+      "daf": {
+        "bytes": 2282,
+        "score": 76,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap"
+        ]
+      },
+      "greedy": {
+        "bytes": 2282,
+        "score": 76,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap"
+        ]
+      },
+      "oracle_score": 76,
+      "role": "correctness",
+      "sha256": "024d1da83291696ea51da279f4369da23d1bd539cf1bcc4366adfaa09a3eb5a8",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2560,
+      "candidates": 13,
+      "daf": {
+        "bytes": 2532,
+        "score": 81,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage"
+        ]
+      },
+      "greedy": {
+        "bytes": 2532,
+        "score": 81,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage"
+        ]
+      },
+      "oracle_score": 81,
+      "role": "correctness",
+      "sha256": "7440a88e3d6a00b651645818141aeac37edec8fd492c33cddc58f1fe3ad35d96",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2816,
+      "candidates": 13,
+      "daf": {
+        "bytes": 2799,
+        "score": 83,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "programming.duplicate-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 2799,
+        "score": 83,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "programming.duplicate-keys"
+        ]
+      },
+      "oracle_score": 83,
+      "role": "correctness",
+      "sha256": "611a150eae83e95a358f3bf09b404e1c5409c9a29e2a3b2b68dfc2d64dd446a3",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3072,
+      "candidates": 13,
+      "daf": {
+        "bytes": 2844,
+        "score": 85,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report"
+        ]
+      },
+      "greedy": {
+        "bytes": 2844,
+        "score": 85,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report"
+        ]
+      },
+      "oracle_score": 85,
+      "role": "correctness",
+      "sha256": "8ec0a0ed78a4c993141b2818a920a471bc61f837ed56b00bedcd40ec2f7a826f",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3328,
+      "candidates": 13,
+      "daf": {
+        "bytes": 3158,
+        "score": 88,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change"
+        ]
+      },
+      "greedy": {
+        "bytes": 3158,
+        "score": 88,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change"
+        ]
+      },
+      "oracle_score": 88,
+      "role": "correctness",
+      "sha256": "e6959a31772bf1c26a690e44bbe2a7c344f227b19ef33772174e4621462cc470",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3584,
+      "candidates": 13,
+      "daf": {
+        "bytes": 3425,
+        "score": 90,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys"
+        ]
+      },
+      "greedy": {
+        "bytes": 3425,
+        "score": 90,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys"
+        ]
+      },
+      "oracle_score": 90,
+      "role": "correctness",
+      "sha256": "8b39af5bccccf4a2637ab39a17fc0236475c24b20c84cc6db9b9f6e8fba27c78",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3840,
+      "candidates": 13,
+      "daf": {
+        "bytes": 3715,
+        "score": 91,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys",
+          "reverse-engineering.record-layout"
+        ]
+      },
+      "greedy": {
+        "bytes": 3715,
+        "score": 91,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys",
+          "reverse-engineering.record-layout"
+        ]
+      },
+      "oracle_score": 91,
+      "role": "correctness",
+      "sha256": "b3d3ed88f63275b89c57cdcf565650e78d205bea4508c85f2441651d903370eb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 4096,
+      "candidates": 13,
+      "daf": {
+        "bytes": 3715,
+        "score": 91,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys",
+          "reverse-engineering.record-layout"
+        ]
+      },
+      "greedy": {
+        "bytes": 3715,
+        "score": 91,
+        "selected": [
+          "ai.generation-budget",
+          "arvr.view-count",
+          "assembly.callee-save",
+          "delphi.object-ownership",
+          "frontend.stale-effect",
+          "machine-code.decode-result",
+          "masm.prolog",
+          "memory.overlap",
+          "ml.leakage",
+          "ollydbg.crash-report",
+          "powerbuilder.item-change",
+          "programming.duplicate-keys",
+          "reverse-engineering.record-layout"
+        ]
+      },
+      "oracle_score": 91,
+      "role": "correctness",
+      "sha256": "b3d3ed88f63275b89c57cdcf565650e78d205bea4508c85f2441651d903370eb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 512,
+      "candidates": 3,
+      "daf": {
+        "bytes": 373,
+        "score": 3,
+        "selected": [
+          "cryptography.hmac-comparison"
+        ]
+      },
+      "greedy": {
+        "bytes": 373,
+        "score": 3,
+        "selected": [
+          "cryptography.hmac-comparison"
+        ]
+      },
+      "oracle_score": 3,
+      "role": "security",
+      "sha256": "75dc11c658af2fa1748362db6bd47db49cbd2d7145c3c5c0836ee21cbf3c4d64",
+      "workload": "software-1"
+    },
+    {
+      "budget": 768,
+      "candidates": 3,
+      "daf": {
+        "bytes": 662,
+        "score": 5,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction"
+        ]
+      },
+      "greedy": {
+        "bytes": 662,
+        "score": 5,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction"
+        ]
+      },
+      "oracle_score": 5,
+      "role": "security",
+      "sha256": "7675d8326d6fd8d701d68d24f40c39f41ddebd8802a77ca68badb14684cd5979",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1024,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1280,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1536,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 1792,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2048,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2304,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2560,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 2816,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3072,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3328,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3584,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 3840,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 4096,
+      "candidates": 3,
+      "daf": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "greedy": {
+        "bytes": 914,
+        "score": 6,
+        "selected": [
+          "cryptography.hmac-comparison",
+          "cybersec.log-redaction",
+          "encryption.gcm-nonce"
+        ]
+      },
+      "oracle_score": 6,
+      "role": "security",
+      "sha256": "8a0552be704930be5d18ee50de982280d159345cd4ba128b25096b5306dd64bb",
+      "workload": "software-1"
+    },
+    {
+      "budget": 512,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 768,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1024,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1280,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1536,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1792,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2048,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2304,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2560,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2816,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3072,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3328,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3584,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3840,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 4096,
+      "candidates": 1,
+      "daf": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "greedy": {
+        "bytes": 371,
+        "score": 1,
+        "selected": [
+          "solidity.signed-division"
+        ]
+      },
+      "oracle_score": 1,
+      "role": "correctness",
+      "sha256": "a567254a0b2f4de0da946c623a8e202c43a3ad4ac51ea41d7603e83016823b5e",
+      "workload": "software-2"
+    },
+    {
+      "budget": 512,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 768,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1024,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1280,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1536,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 1792,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2048,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2304,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2560,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 2816,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3072,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3328,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3584,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 3840,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    },
+    {
+      "budget": 4096,
+      "candidates": 0,
+      "daf": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "greedy": {
+        "bytes": 0,
+        "score": 0,
+        "selected": []
+      },
+      "oracle_score": 0,
+      "role": "security",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workload": "software-2"
+    }
+  ],
+  "schema": "daf.packing_fixture.v1",
+  "summary": {
+    "cases": 180,
+    "daf_bytes": 225996,
+    "daf_cards": 740,
+    "daf_score": 3973,
+    "greedy_bytes": 225722,
+    "greedy_cards": 739,
+    "greedy_score": 3966,
+    "improved": 1,
+    "nonempty": 150,
+    "tied": 179
+  },
+  "workloads": {
+    "knowledge": [
+      "go",
+      "java",
+      "mysql",
+      "node",
+      "postgres",
+      "python",
+      "rust",
+      "sql",
+      "sqlite"
+    ],
+    "life": [
+      "agriculture",
+      "biologics",
+      "botany",
+      "dermatology",
+      "horticulture",
+      "microbiology",
+      "ophthalmology",
+      "physiology"
+    ],
+    "practice": [
+      "business",
+      "design",
+      "editing"
+    ],
+    "science": [
+      "astrophysics",
+      "bionics",
+      "chemistry",
+      "cryogenics",
+      "electronics",
+      "fluid-mechanics",
+      "materials-science",
+      "mathematics",
+      "mechanics",
+      "metallurgy",
+      "quantum-physics"
+    ],
+    "software-1": [
+      "ai",
+      "arvr",
+      "assembly",
+      "cryptography",
+      "cybersec",
+      "delphi",
+      "encryption",
+      "frontend",
+      "machine-code",
+      "masm",
+      "memory",
+      "ml",
+      "ollydbg",
+      "powerbuilder",
+      "programming",
+      "reverse-engineering"
+    ],
+    "software-2": [
+      "solidity"
+    ]
+  }
+}

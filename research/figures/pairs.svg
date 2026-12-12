@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 337">
+<title>Historical elapsed seconds for each matched workflow pair</title>
+<g font-family="Arial, Liberation Sans, sans-serif" font-size="15">
+<text x="0" y="16" text-anchor="start" fill="#152e48" font-weight="bold" font-size="15">Fixture / run</text>
+<circle cx="168" cy="11" r="5" fill="#00786c"/>
+<text x="180" y="16" text-anchor="start" fill="#00786c" font-weight="bold" font-size="15">DAF</text>
+<circle cx="248" cy="11" r="5" fill="#b54a20"/>
+<text x="260" y="16" text-anchor="start" fill="#b54a20" font-weight="bold" font-size="15">Native</text>
+<text x="696" y="16" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">Native / DAF</text>
+<rect x="0" y="234" width="700" height="53" rx="2" fill="#f1f6f8"/>
+<path d="M126.0,34 L126.0,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="126.0" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">0</text>
+<path d="M210.39999999999998,34 L210.39999999999998,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="210.39999999999998" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">20</text>
+<path d="M294.79999999999995,34 L294.79999999999995,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="294.79999999999995" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">40</text>
+<path d="M379.2,34 L379.2,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="379.2" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">60</text>
+<path d="M463.59999999999997,34 L463.59999999999997,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="463.59999999999997" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">80</text>
+<path d="M548.0,34 L548.0,289" stroke="#d3e0e5" stroke-width="1"/>
+<text x="548.0" y="309" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">100</text>
+<text x="342" y="333" text-anchor="middle" fill="#445c70" font-weight="normal" font-size="15">Workflow time (seconds)</text>
+<text x="8" y="51" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">201 / 1</text>
+<path d="M204.27,46 L423.78,46" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="204.27" cy="46" r="5" fill="#00786c"/>
+<circle cx="423.78" cy="46" r="5" fill="#b54a20"/>
+<text x="692" y="51" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.805×</text>
+<text x="8" y="75" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">201 / 2</text>
+<path d="M197.55,70 L419.42,70" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="197.55" cy="70" r="5" fill="#00786c"/>
+<circle cx="419.42" cy="70" r="5" fill="#b54a20"/>
+<text x="692" y="75" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">4.101×</text>
+<text x="8" y="99" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">202 / 1</text>
+<path d="M201.35,94 L403.09,94" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="201.35" cy="94" r="5" fill="#00786c"/>
+<circle cx="403.09" cy="94" r="5" fill="#b54a20"/>
+<text x="692" y="99" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.677×</text>
+<text x="8" y="123" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">202 / 2</text>
+<path d="M203.49,118 L397.91,118" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="203.49" cy="118" r="5" fill="#00786c"/>
+<circle cx="397.91" cy="118" r="5" fill="#b54a20"/>
+<text x="692" y="123" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.509×</text>
+<text x="8" y="147" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">203 / 1</text>
+<path d="M199.44,142 L390.96,142" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="199.44" cy="142" r="5" fill="#00786c"/>
+<circle cx="390.96" cy="142" r="5" fill="#b54a20"/>
+<text x="692" y="147" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.608×</text>
+<text x="8" y="171" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">203 / 2</text>
+<path d="M204.59,166 L410.72,166" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="204.59" cy="166" r="5" fill="#00786c"/>
+<circle cx="410.72" cy="166" r="5" fill="#b54a20"/>
+<text x="692" y="171" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.623×</text>
+<text x="8" y="195" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">204 / 1</text>
+<path d="M197.24,190 L391.17,190" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="197.24" cy="190" r="5" fill="#00786c"/>
+<circle cx="391.17" cy="190" r="5" fill="#b54a20"/>
+<text x="692" y="195" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.722×</text>
+<text x="8" y="219" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">204 / 2</text>
+<path d="M203.79,214 L401.31,214" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="203.79" cy="214" r="5" fill="#00786c"/>
+<circle cx="401.31" cy="214" r="5" fill="#b54a20"/>
+<text x="692" y="219" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">3.539×</text>
+<text x="8" y="253" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">Coding 1</text>
+<path d="M294.86,248 L564.95,248" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="294.86" cy="248" r="5" fill="#00786c"/>
+<circle cx="564.95" cy="248" r="5" fill="#b54a20"/>
+<text x="692" y="253" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">2.600×</text>
+<text x="8" y="277" text-anchor="start" fill="#152e48" font-weight="normal" font-size="15">Coding 2</text>
+<path d="M288.39,272 L511.49,272" stroke="#b1c6cd" stroke-width="2"/>
+<circle cx="288.39" cy="272" r="5" fill="#00786c"/>
+<circle cx="511.49" cy="272" r="5" fill="#b54a20"/>
+<text x="692" y="277" text-anchor="end" fill="#152e48" font-weight="bold" font-size="15">2.374×</text>
+</g>
+</svg>
