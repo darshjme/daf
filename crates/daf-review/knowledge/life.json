@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "biologics.approval-count",
+      "roles": ["correctness"],
+      "paths": ["life/biologics/"],
+      "source": "https://purplebooksearch.fda.gov/downloads",
+      "text": "For FDA Purple Book monthly reports, only N denotes a new approval. Does the count also include R entries for previously approved products or duplicate the change list in the full table?"
+    },
+    {
+      "id": "biologics.source-integrity",
+      "roles": ["security"],
+      "paths": ["life/biologics/"],
+      "source": "https://www.w3.org/TR/dwbp/",
+      "text": "Could a third-party edit to a biologics registry extract appear under the original publisher's name? Check whether the export distinguishes the source release, editor and subsequent transformations."
+    },
+    {
+      "id": "agriculture.yield-units",
+      "roles": ["correctness"],
+      "paths": ["life/agriculture/"],
+      "source": "https://data.fao.org/catalog/iso/d24a448b-3b62-4c09-8c1d-4a39bb599876",
+      "text": "For FAOSTAT crop summaries, check the input units and match crop, place and year. A total of 12 tonnes over 3 harvested hectares implies 4 t/ha. Does the displayed yield agree after conversion?"
+    },
+    {
+      "id": "agriculture.suppressed-cells",
+      "roles": ["security"],
+      "paths": ["life/agriculture/"],
+      "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Watersheds/wtrsheds.pdf#page=6",
+      "text": "A USDA agricultural census cell marked (D) protects individual farms. Does a new summary preserve that suppression in its drill-down rows and downloadable tables?"
+    },
+    {
+      "id": "horticulture.zone-uncertainty",
+      "roles": ["correctness"],
+      "paths": ["life/horticulture/"],
+      "source": "https://planthardiness.ars.usda.gov/pages/how-to-use-the-maps",
+      "text": "A USDA hardiness zone summarizes average annual extreme winter lows. Does a site report cite the map period and acknowledge local variation before making a claim about survival at one address?"
+    },
+    {
+      "id": "horticulture.sales-disclosure",
+      "roles": ["security"],
+      "paths": ["life/horticulture/"],
+      "source": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Census_of_Horticulture_Specialties/intro.pdf#page=2",
+      "text": "A published count of horticultural businesses can accompany withheld sales. Does a chart expose a sales figure for a suppressed category through tooltips or calculated labels?"
+    },
+    {
+      "id": "botany.ambiguous-names",
+      "roles": ["correctness"],
+      "paths": ["life/botany/"],
+      "source": "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation",
+      "text": "If a plant name has multiple possible matches in GBIF, does the report preserve the original name, family and checklist? Check whether a match only to genus was promoted to a species count."
+    },
+    {
+      "id": "botany.sensitive-locality",
+      "roles": ["security"],
+      "paths": ["life/botany/"],
+      "source": "https://docs.gbif.org/sensitive-species-best-practices/en/",
+      "text": "When a sensitive plant record has a generalized location, could its free-text locality still reveal the precise site? Check whether public maps retain the stated coordinate uncertainty."
+    },
+    {
+      "id": "microbiology.taxonomy-revision",
+      "roles": ["correctness"],
+      "paths": ["life/microbiology/"],
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK54428/",
+      "text": "In a historical taxonomy report, can a change in counts arise from a merged or deleted NCBI TaxID? Check whether the report preserves the original ID, revision date and unresolved records."
+    },
+    {
+      "id": "microbiology.record-privacy",
+      "roles": ["security"],
+      "paths": ["life/microbiology/"],
+      "source": "https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html",
+      "text": "For a clinical report claiming HIPAA Safe Harbor, check the redaction policy for free-text notes as well as table columns. Could a copied note expose a name or full admission date?"
+    },
+    {
+      "id": "physiology.signal-units",
+      "roles": ["correctness"],
+      "paths": ["life/physiology/"],
+      "source": "https://physionet.org/physiotools/wpg/wpg_3.htm",
+      "text": "Do WFDB plots use the recorded sampling frequency and per-signal gain? Two channels with identical digital counts but different gains can represent different physical amplitudes."
+    },
+    {
+      "id": "physiology.restricted-export",
+      "roles": ["security"],
+      "paths": ["life/physiology/"],
+      "source": "https://physionet.org/news/post/gpt-responsible-use/",
+      "text": "Could a new agent prompt or remote log include credentialed PhysioNet data? Check the applicable agreement and approved recipients. Synthetic examples can demonstrate the export path."
+    },
+    {
+      "id": "ophthalmology.eye-label",
+      "roles": ["correctness"],
+      "paths": ["life/ophthalmology/"],
+      "source": "https://dicom.nema.org/MEDICAL/Dicom/2025e/output/chtml/part03/sect_C.8.17.5.html",
+      "text": "For DICOM ophthalmic photography, check Image Laterality (0020,0062) per image. If a series contains left and right views, does the report assign the first image's eye to every view?"
+    },
+    {
+      "id": "ophthalmology.image-privacy",
+      "roles": ["security"],
+      "paths": ["life/ophthalmology/"],
+      "source": "https://dicom.nema.org/medical/dicom/2024c/output/chtml/part15/sect_E.3.html",
+      "text": "If a DICOM export strips metadata, could a name still be visible in the image pixels? Check whether the release review covers burned-in text and derived thumbnails."
+    },
+    {
+      "id": "dermatology.population-coverage",
+      "roles": ["correctness"],
+      "paths": ["life/dermatology/"],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9845064/",
+      "text": "Does a dermatology image study claim similar performance across skin tones using only a pooled score? Check the labeling method, group counts, missing labels and uncertainty for each reported group."
+    },
+    {
+      "id": "dermatology.photo-privacy",
+      "roles": ["security"],
+      "paths": ["life/dermatology/"],
+      "source": "https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html",
+      "text": "For a release claiming HIPAA Safe Harbor, could a full-face photograph or comparable identifying image appear in a gallery, preview or linked original even if the caption is anonymous?"
+    }
+  ]
+}

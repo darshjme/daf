@@ -8,7 +8,32 @@ cargo build --locked -p daf
   --state-dir /path/to/review-runs/change-001 --model YOUR_MODEL
 ```
 
-The provider is the installed, authenticated Codex CLI. `--provider-executable` selects its executable. No shell command string is evaluated. JSON on stdout is the report; the run directory retains the durable journal. Use a state directory outside the reviewed repository. Run the same command with the same inputs to resume. Choose a new run directory after changing the reviewed content or provider configuration; a fingerprint mismatch rejects stale reuse.
+By default DAF uses the installed, authenticated Codex CLI. Use `--use-provider` to switch to the [configured provider](AI-PROVIDERS.md). `--provider-executable` selects its executable. No shell command string is evaluated. JSON on stdout is the report; the run directory retains the durable journal. Use a state directory outside the reviewed repository. Run the same command with the same inputs to resume. Choose a new run directory after changing the reviewed content or provider configuration; a fingerprint mismatch rejects stale reuse.
+
+## Check cost before running
+
+From a working tree with tracked edits, preview both roles locally. This reads the diff without calling a provider or opening the journal.
+
+```sh
+daf review --repo . --preview --context-lines 1 --builtin-knowledge \
+  --topic postgres --knowledge-bytes 1024 --max-prompt-bytes 32000
+```
+
+`--context-lines` keeps one to five unchanged lines around each hunk, default five. A shorter window can hide an important check. Each role gets its own card budget including framing. The [reference library](../examples/review/README.md) is opt-in. Repeat `--topic` to prioritize more cards or `--knowledge FILE` for local packs. The full prompt limit applies separately to each reviewer. If either prompt is too large, neither call starts.
+
+To run the review, keep the same context settings and choose fresh paths outside the repository. For example, run these commands in a shell with a configured provider.
+
+```sh
+run=$(mktemp -d)
+daf review --repo . --state-dir "$run/state" --context-lines 1 \
+  --builtin-knowledge --topic postgres --knowledge-bytes 1024 \
+  --max-prompt-bytes 32000 --heartbeat-secs 10 --stop-after-tokens 10000 \
+  --fail-on high --trace-file "$run/review.jsonl"
+```
+
+The heartbeat writes progress to stderr without more model calls. [Local trace files](CONSOLE.md#inspect-execution) require a fresh filename on each run. Reuse the same state directory and repeat the token threshold on each resume. It counts reported input plus output across attempts, including saved usage. Missing or zero combined usage and unresolved interrupted calls block further calls under this limit. A call already underway can exceed the threshold. Treat this as a stop between calls, never a billing cap.
+
+`--fail-on high` returns a nonzero exit status for high or critical findings. An empty or incomplete review cannot pass this check. A passing review can still miss defects.
 
 ## Execution and recovery
 
@@ -37,7 +62,7 @@ This workflow adds an application contract above existing DAF plans, workers and
 
 The design follows the reusable-workflow lesson from [Claude Code workflows](https://code.claude.com/docs/en/workflows): named contracts, validated results and explicit recovery matter more than adding another set of agent-spawn commands. Existing DAF plans already provide dependencies, capability admission and retries. This implementation supplies the application lifecycle and provider evidence that were missing.
 
-The first version targets tracked textual changes against a commit. Untracked files must be added to Git before review. Check the run report and errors for unsupported inputs; do not interpret an omitted file as reviewed. The provider runs from an isolated temporary directory with project-document discovery disabled and a read-only sandbox, but repository contents are still untrusted model input. Findings are advisory output and never execute commands.
+The first version targets tracked textual changes against a commit. Untracked files must be added to Git before review. Check the run report and errors for unsupported inputs; do not interpret an omitted file as reviewed. The default Codex provider runs from an isolated temporary directory with project-document discovery disabled and a read-only sandbox, but repository contents are still untrusted model input. Findings are advisory output and never execute commands.
 
 ## Verification
 

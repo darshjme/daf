@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "electronics.frequency-axis",
+      "roles": ["correctness"],
+      "paths": ["science/electronics/"],
+      "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.freqz.html",
+      "text": "Trace the frequency axis from SciPy freqz to the plot. Its default unit is radians per sample. At 4 kHz sampling, does pi/2 land at 1 kHz on a plot labeled in Hz?"
+    },
+    {
+      "id": "bionics.marker-time",
+      "roles": ["correctness"],
+      "paths": ["science/bionics/"],
+      "source": "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53089972/Marker%2B.trc%2BFiles",
+      "text": "Check how simulated OpenSim marker tracks align with controller logs. In a .trc file starting at frame 101 with DataRate 50 Hz, frame 102 should map to 0.02 s relative to the start."
+    },
+    {
+      "id": "cryogenics.fit-domain",
+      "roles": ["correctness"],
+      "paths": ["science/cryogenics/"],
+      "source": "https://trc.nist.gov/cryogenics/materials/304Stainless/304Stainless_rev.htm",
+      "text": "Check each NIST 304 stainless fit against its own temperature range in kelvin. At 2 K the conductivity equation is in range but the specific heat equation is out of range. Does the lookup flag that?"
+    },
+    {
+      "id": "quantum-physics.bit-order",
+      "roles": ["correctness"],
+      "paths": ["science/quantum-physics/"],
+      "source": "https://quantum.cloud.ibm.com/docs/en/qiskit/bit-ordering",
+      "text": "Trace Qiskit measurements through the qubit-to-bit map and result decoder. For a single two-bit register, the string '01' sets classical bit 0. Check that diagram order cannot reverse the decoded value."
+    },
+    {
+      "id": "materials-science.cell-scaling",
+      "roles": ["correctness"],
+      "paths": ["science/materials-science/"],
+      "source": "https://docs.ase-lib.org/_modules/ase/atoms.html",
+      "text": "Does an ASE cell resize intend to preserve fractional or Cartesian positions? Doubling a cell axis with set_cell leaves atoms fixed by default. Test an atom away from the origin to expose the difference."
+    },
+    {
+      "id": "metallurgy.phase-fractions",
+      "roles": ["correctness"],
+      "paths": ["science/metallurgy/"],
+      "source": "https://pycalphad.org/docs/latest/examples/3_High_Throughput_Analysis/2_UsingCalculationResults.html",
+      "text": "When plotting pycalphad phase fractions, check that each condition selects the phase by name. Can a fixed vertex index pick another phase or an empty slot at a phase boundary?"
+    },
+    {
+      "id": "mechanics.euler-frames",
+      "roles": ["correctness"],
+      "paths": ["science/mechanics/"],
+      "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.transform.Rotation.from_euler.html",
+      "text": "Check the intended rotation frame in SciPy from_euler. Uppercase sequences are intrinsic and lowercase are extrinsic. Compare two successive quarter turns about distinct axes on a basis vector."
+    },
+    {
+      "id": "fluid-mechanics.pressure",
+      "roles": ["correctness"],
+      "paths": ["science/fluid-mechanics/"],
+      "source": "https://doc.openfoam.com/2306/tools/processing/solvers/algorithm-kinematic-pressure/",
+      "text": "Check dimensions before labeling OpenFOAM p as Pa. Both static and kinematic pressure can use that field name. Test a constant density other than one to expose missing or repeated conversion."
+    },
+    {
+      "id": "astrophysics.observation-time",
+      "roles": ["correctness"],
+      "paths": ["science/astrophysics/"],
+      "source": "https://maia.usno.navy.mil/products/leap-second.htm",
+      "text": "Trace the time scale of observation timestamps into elapsed-time calculations. The UTC interval from 2016-12-31 23:59:59 to 2017-01-01 00:00:00 spans two SI seconds because it includes a leap second."
+    },
+    {
+      "id": "mathematics.tolerance",
+      "roles": ["correctness"],
+      "paths": ["science/mathematics/"],
+      "source": "https://numpy.org/doc/stable/reference/generated/numpy.isclose.html",
+      "text": "NumPy isclose scales relative tolerance by its second argument. Is that the intended reference? With atol=0 and rtol=0.1, isclose(9, 10) passes while isclose(10, 9) fails."
+    },
+    {
+      "id": "chemistry.molality",
+      "roles": ["correctness"],
+      "paths": ["science/chemistry/"],
+      "source": "https://goldbook.iupac.org/terms/view/M03970",
+      "text": "Trace the denominator of molality in mol/kg to the solvent mass. Use a record with distinct solvent and total solution masses. Check that a zero solvent mass is flagged as undefined."
+    }
+  ]
+}

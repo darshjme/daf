@@ -6,6 +6,9 @@
 
 pub mod commands;
 pub mod display;
+pub mod provider;
+pub mod session;
+pub mod terminal;
 
 use clap::{Parser, Subcommand, ValueEnum};
 
@@ -55,9 +58,33 @@ pub struct Cli {
 
 #[derive(Debug, Subcommand)]
 pub enum Command {
+    /// Ask one question, or run a local command such as '/topics sql'.
+    Ask {
+        #[command(flatten)]
+        settings: session::Settings,
+        /// Text of a question or command. Omit to read standard input.
+        input: Option<String>,
+        /// Pin a knowledge selector before asking.
+        #[arg(long)]
+        topic: Option<String>,
+    },
+    /// Start a line-oriented conversation. Works with pipes.
+    Repl(session::Settings),
+    /// Open the interactive terminal workspace.
+    Tui(session::Settings),
+    /// Serve a private, in-memory dashboard on the loopback interface.
+    Web {
+        #[command(flatten)]
+        settings: session::Settings,
+        /// Local port. Zero selects an available port.
+        #[arg(long, default_value_t = 0)]
+        port: u16,
+    },
     /// Run a portable coding-agent process adapter.
     #[command(subcommand)]
     Adapter(commands::adapter::AdapterCommand),
+    /// Browse DAF knowledge or recall bounded guidance offline by path.
+    Knowledge(commands::knowledge::KnowledgeArgs),
     /// Review changed tracked files with resumable specialists.
     Review(commands::review::ReviewArgs),
 
@@ -88,3 +115,5 @@ pub enum Command {
     /// Show cluster status dashboard.
     Status(commands::status::StatusArgs),
 }
+mod telemetry;
+pub mod web;

@@ -65,6 +65,7 @@ finding={{'path':'a.rs','line':2,'severity':'high','title':'Changed answer','bod
 if mode=='invalid-first' and count==0: finding['path']='unrelated.rs'
 print(json.dumps({{'type':'item.completed','item':{{'type':'agent_message','text':json.dumps({{'findings':[finding]}})}}}}))
 usage={{'input_tokens':10,'cached_input_tokens':3,'output_tokens':5}}
+if mode=='empty-meter': usage=dict.fromkeys(usage,0)
 print(json.dumps({{'type':'turn.completed',**({{}} if mode=='unknown' else {{'usage':usage}})}}))
 if mode=='failed': sys.exit(2)
 "#
@@ -481,4 +482,106 @@ sys.exit(result.returncode)
             .contains("repository changed while collecting snapshot")
     );
     assert_eq!(f.calls(), 0);
+}
+use daf_review::{ReviewPolicy, context::KnowledgeBase, preview_review, run_review_with_policy};
+
+#[tokio::test]
+async fn preview_redacts_payloads_and_size_check_is_atomic() {
+    let f = Fixture::new("success");
+    let mut policy = ReviewPolicy {
+        knowledge: Some(KnowledgeBase::built_in().unwrap()),
+        ..Default::default()
+    };
+    let plan = preview_review(&f.options(), &policy).unwrap();
+    assert_eq!(plan.roles.len(), 2);
+    assert!(!f.options().state_dir.exists());
+    let display = serde_json::to_string(&plan).unwrap();
+    assert!(!display.contains("fn answer"));
+    assert!(!display.contains("https://"));
+    for r in plan.roles.values() {
+        assert!(r.prompt.contains("fn answer"));
+        assert_eq!(r.prompt.len(), r.prompt_bytes);
+        assert!(!r.selected.is_empty());
+    }
+    policy.max_prompt_bytes = Some(plan.roles.values().map(|r| r.prompt_bytes).max().unwrap() - 1);
+    let err = run_review_with_policy(f.options(), f.provider(), policy)
+        .await
+        .unwrap_err();
+    assert!(err.to_string().contains("no provider called"));
+    assert_eq!(f.calls(), 0);
+}
+
+#[tokio::test]
+async fn resume_binds_selected_knowledge_and_diff_context_only() {
+    let f = Fixture::new("success");
+    let with_notes = |selected: &str, unrelated: &str, context_lines| {
+        let kb = serde_json::from_value(serde_json::json!({"version":1,"cards":[
+            {"id":"one","roles":["correctness"],"extensions":["rs"],"source":"local","text":selected},
+            {"id":"two","roles":["security"],"extensions":["go"],"source":"local","text":unrelated}
+        ]})).unwrap();
+        ReviewPolicy {
+            knowledge: Some(kb),
+            context_lines,
+            ..Default::default()
+        }
+    };
+    let run = |policy| run_review_with_policy(f.options(), f.provider(), policy);
+    let (_, prompts) = run(with_notes("first note", "other note", 1))
+        .await
+        .unwrap();
+    assert!(prompts.roles["correctness"].prompt.contains("first note"));
+    assert!(!prompts.roles["security"].prompt.contains("first note"));
+    assert_eq!(f.calls(), 2);
+    run(with_notes("first note", "updated note", 1))
+        .await
+        .unwrap();
+    for policy in [
+        with_notes("changed note", "other note", 1),
+        with_notes("first note", "other note", 5),
+    ] {
+        assert!(
+            run(policy)
+                .await
+                .unwrap_err()
+                .to_string()
+                .contains("fingerprint")
+        );
+    }
+    assert_eq!(f.calls(), 2);
+}
+
+#[tokio::test]
+async fn token_admission_counts_history_once_including_retries() {
+    for (mode, message) in [
+        ("success", "threshold reached"),
+        ("unknown", "usage unknown"),
+        ("empty-meter", "usage unknown"),
+        ("invalid-first", "threshold reached"),
+    ] {
+        let f = Fixture::new(mode);
+        let run = |limit| {
+            run_review_with_policy(
+                f.options(),
+                f.provider(),
+                ReviewPolicy {
+                    stop_after_tokens: Some(limit),
+                    ..Default::default()
+                },
+            )
+        };
+        assert!(run(0).await.is_err());
+        assert_eq!(f.calls(), 0);
+        for _ in 0..2 {
+            let err = run(15).await.unwrap_err();
+            assert!(err.to_string().contains(message), "{mode}: {err}");
+            assert_eq!(f.calls(), 1);
+        }
+        if mode == "success" {
+            // Ten input (three cached) plus five output. The second call may cross 16.
+            let (report, _) = run(16).await.unwrap();
+            assert_eq!(report.completed_roles.len(), 2);
+            run(0).await.unwrap();
+            assert_eq!(f.calls(), 2);
+        }
+    }
 }

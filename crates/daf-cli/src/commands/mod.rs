@@ -8,6 +8,7 @@ pub mod adapter;
 pub mod agent;
 pub mod configure;
 pub mod init;
+pub mod knowledge;
 pub mod log;
 pub mod provision;
 pub mod review;

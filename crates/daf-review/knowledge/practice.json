@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "business.replay",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/business/",
+        "business/"
+      ],
+      "extensions": [
+        "bpmn"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Model an order that succeeds just before the client times out. When the same request is retried, trace the order identifier through fulfillment, billing and reconciliation. Which step could happen twice?"
+    },
+    {
+      "id": "business.handoff",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/business/",
+        "business/"
+      ],
+      "extensions": [
+        "bpmn"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Follow one rejected request back to the submitter. Check who owns it after rejection, how a corrected version re-enters review and what closes the outstanding task."
+    },
+    {
+      "id": "business.approval",
+      "roles": [
+        "security"
+      ],
+      "paths": [
+        "practice/business/",
+        "business/"
+      ],
+      "extensions": [
+        "bpmn"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "For a change to price or payee after approval, verify which version was authorized, who can submit and approve it, and which event records each decision."
+    },
+    {
+      "id": "design.focus",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/design/",
+        "design/"
+      ],
+      "extensions": [
+        "tsx",
+        "jsx",
+        "html"
+      ],
+      "source": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "text": "Walk a keyboard user through opening a dialog, encountering an error and closing it. Check the focus position at each step and whether the next action is reachable."
+    },
+    {
+      "id": "design.reflow",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/design/",
+        "design/"
+      ],
+      "extensions": [
+        "css",
+        "scss"
+      ],
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "text": "At a viewport 320 CSS pixels wide, try long translated labels, zoom and an inline validation message. Flag obscured actions or lost information. Identify components that genuinely need two dimensions."
+    },
+    {
+      "id": "design.recovery",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/design/",
+        "design/"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Trace the primary action through empty, loading, error and success views. Check whether failure preserves edits and whether retry can create a duplicate result."
+    },
+    {
+      "id": "design.masking",
+      "roles": [
+        "security"
+      ],
+      "paths": [
+        "practice/design/",
+        "design/"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Review the state visible to a signed-out user, including cached thumbnails and activity previews. Check whether a sensitive field remains visible after a role change."
+    },
+    {
+      "id": "editing.facts",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/editing/",
+        "editing/"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Pick a quantitative claim in the headline. Compare its source, units, denominator, date range and uncertainty with the table and caption. Check whether an association became a causal claim in the edit."
+    },
+    {
+      "id": "editing.timeline",
+      "roles": [
+        "correctness"
+      ],
+      "paths": [
+        "practice/editing/",
+        "editing/"
+      ],
+      "extensions": [
+        "vtt",
+        "srt"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Check a caption on each side of a cut against the final audio, including its speaker and timing. Check exported captions again after a frame rate or timeline change."
+    },
+    {
+      "id": "editing.release",
+      "roles": [
+        "security"
+      ],
+      "paths": [
+        "practice/editing/",
+        "editing/"
+      ],
+      "source": "DAF practice checklist v1",
+      "text": "Before release, compare assets against the permissions log and intended audience. Inspect the export for personal data in hidden layers, comments, captions and metadata."
+    }
+  ]
+}

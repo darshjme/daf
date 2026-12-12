@@ -5,6 +5,12 @@ All notable changes to DAF will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased — agent console and review
+
+- Run interactive sessions in the terminal or local dashboard. Inspect the shadow plan, set concurrency and export local OpenTelemetry traces.
+- Preview review prompts, select reference cards within a byte limit, stop on reported token usage and reject findings by severity.
+- Compute each ready wave from live graph state. Add paired measurements, reproduction scripts and the [research draft](research/DAF-v1.3.pdf).
+
 ## Unreleased — portfolio and graph export
 
 ### Fixed

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DAF · Agent workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="logo" fill="currentColor" stroke="none">
+        <path d="M2 4h11a8 8 0 1 1 0 16H2l3-5h8a3 3 0 1 0 0-6H2z"/>
+        <path d="M2 11h12l-2 2H2z"/>
+      </g>
+      <path id="menu" d="M3 5h18M3 12h18M3 19h18"/>
+      <path id="close" d="M6 6l12 12M6 18L18 6"/>
+      <g id="find"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></g>
+      <path id="chevron" d="M7 10l5 5 5-5"/>
+      <path id="pin" d="M7 3h10l-2 3v5l4 4H5l4-4V6zM12 15v7"/>
+      <path id="shield" d="M4 5l8-3 8 3v6c0 5-4 8-8 11-4-3-8-6-8-11zM9 11l2 2 4-4"/>
+      <path id="code" d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/>
+      <path id="db" d="M4 6c0-5 16-5 16 0s-16 5-16 0v12c0 5 16 5 16 0V6M4 12c0 5 16 5 16 0"/>
+      <path id="leaf" d="M4 20L15 9M7 17C1 5 16 6 20 3c1 14-5 17-13 14z"/>
+      <path id="flask" d="M8 3h8M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"/>
+      <path id="layers" d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>
+      <path id="copy" d="M9 9h12v12H9zM5 15H3V3h12v2"/>
+      <path id="arrow" d="M12 20V4M5 11l7-7 7 7"/>
+      <path id="external" d="M6 18L18 6M6 6h12v12"/>
+      <path id="again" d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/>
+      <path id="command" d="M3 6l6 6-6 6M12 18h9"/>
+      <g id="info"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2l-2 2v1m0 3v.1"/></g>
+    </defs>
+  </svg>
+
+  <header>
+    <button class="icon mobile" id="open" aria-label="Open knowledge library" aria-controls="library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#menu"/></svg></button>
+    <strong class="wordmark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#logo"/></svg>DAF</strong>
+    <span class="subtitle">Agent workspace</span>
+    <button id="provider" class="pill" title="Provider setup"><span class="dot"></span><span id="model">Connecting</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#chevron"/></svg></button>
+    <button id="help" class="icon" aria-label="Commands and shortcuts" title="Commands and shortcuts"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#info"/></svg></button>
+    <button id="reset" class="icon" aria-label="Reset session" title="Reset session" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#again"/></svg></button>
+  </header>
+
+  <aside id="library" aria-labelledby="library-title">
+    <div class="aside-head">
+      <h2 id="library-title">Knowledge <span id="count" class="counter"></span></h2>
+      <button class="icon mobile" id="hide" aria-label="Close library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#find"/></svg>
+      <input type="search" id="search" autocomplete="off" placeholder="Search topics" aria-label="Search topics and selectors">
+      <kbd id="shortcut">Ctrl K</kbd>
+    </label>
+    <div id="filters" role="group" aria-label="Filter by review role">
+      <button value="all" aria-pressed="true">All</button>
+      <button value="correctness" aria-pressed="false">Correctness</button>
+      <button value="security" aria-pressed="false">Security</button>
+    </div>
+    <nav id="topics" aria-label="Pin a topic"></nav>
+  </aside>
+  <button id="backdrop" aria-label="Close library" tabindex="-1" hidden></button>
+
+  <main>
+    <div id="scroll">
+      <div id="stream" class="column">
+        <section id="intro" hidden>
+          <svg class="graph" viewBox="0 0 288 110" fill="none" aria-hidden="true">
+            <defs>
+              <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse" x="6" y="1">
+                <circle cx="6" cy="6" r="1" fill="#dfdeeb"/>
+              </pattern>
+              <linearGradient id="wire"><stop stop-color="#269488"/><stop offset=".55" stop-color="#6354cb"/><stop offset="1" stop-color="#ae6ac4"/></linearGradient>
+            </defs>
+            <rect width="288" height="110" fill="url(#grid)"/>
+            <path stroke="url(#wire)" stroke-width="1.7" d="M12 55h45c32 0 21-36 50-36h71c28 0 19 36 49 36h49M60 55c30 0 20 36 48 36h72c28 0 16-36 48-36M60 55h168"/>
+            <g fill="white" stroke-width="2">
+              <circle cx="60" cy="55" r="6" stroke="#269488"/>
+              <circle cx="108" cy="19" r="6" stroke="#4777b7"/>
+              <circle cx="180" cy="91" r="6" stroke="#8a62cc"/>
+              <circle cx="228" cy="55" r="6" stroke="#ae6ac4"/>
+            </g>
+            <rect x="120" y="31" width="48" height="48" rx="15" fill="#edeaff" stroke="white" stroke-width="4"/>
+            <rect x="124" y="35" width="40" height="40" rx="11" fill="#5841c6"/>
+            <use href="#logo" transform="translate(129 40) scale(1.25)" color="white"/>
+          </svg>
+          <h1>What would you like to check?</h1>
+          <p id="welcome"></p>
+          <div id="examples"></div>
+          <button class="link" id="setup">Set up a provider <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></button>
+        </section>
+        <section id="pinned" hidden aria-label="Pinned references"></section>
+        <section id="messages" aria-label="Conversation"></section>
+        <section id="notice" aria-live="polite" hidden></section>
+        <p id="progress" role="status">Connecting to DAF…</p>
+      </div>
+    </div>
+    <div class="column composer">
+      <div id="error" role="alert" hidden></div>
+      <form id="ask">
+        <textarea id="input" name="input" placeholder="Connecting…" aria-label="Question or command" rows="2" autocomplete="off" disabled></textarea>
+        <div class="tools">
+          <button id="commands" class="icon" type="button" aria-label="Commands and shortcuts" title="Commands and shortcuts"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#command"/></svg></button>
+          <button id="context" type="button" class="link"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg><span id="topic-label">Pin a topic</span></button>
+          <span id="hint"></span>
+          <button id="send" disabled aria-label="Submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </form>
+      <footer>
+        <span id="usage"></span>
+        <button class="link" id="details">Session details</button>
+      </footer>
+    </div>
+  </main>
+  <dialog id="dialog" aria-labelledby="title">
+    <div class="row">
+      <h2 id="title"></h2>
+      <button class="icon" id="dismiss" aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="body"></div>
+  </dialog>
+</body>
+</html>

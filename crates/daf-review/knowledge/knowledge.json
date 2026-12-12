@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "rust.blocking-lock",
+      "roles": ["correctness"],
+      "extensions": ["rs"],
+      "source": "https://tokio.rs/tokio/tutorial/shared-state",
+      "text": "When a blocking mutex guard spans an await, can another task block the same executor thread waiting for that lock? Trace the guard's scope and the second acquisition."
+    },
+    {
+      "id": "rust.sqlx-bind",
+      "roles": ["security"],
+      "extensions": ["rs"],
+      "source": "https://docs.rs/sqlx/latest/sqlx/struct.QueryBuilder.html",
+      "text": "For SQLx QueryBuilder, distinguish static SQL fragments from user values. Trace whether a changed push call embeds an untrusted value that belongs in push_bind."
+    },
+    {
+      "id": "python.cancellation",
+      "roles": ["correctness"],
+      "extensions": ["py"],
+      "source": "https://docs.python.org/3/library/asyncio-task.html",
+      "text": "In asyncio code, does a new handler swallow CancelledError after cleanup? Check how a TaskGroup or timeout observes the cancellation before concluding the change breaks it."
+    },
+    {
+      "id": "python.django-params",
+      "roles": ["security"],
+      "extensions": ["py"],
+      "source": "https://docs.djangoproject.com/en/5.2/topics/db/sql/",
+      "text": "For Django raw SQL, trace external values into raw() or cursor.execute(). Check for string interpolation or quoted placeholders that defeat the driver's parameter handling."
+    },
+    {
+      "id": "node.pg-transaction",
+      "roles": ["correctness"],
+      "extensions": ["js", "cjs", "mjs", "ts", "cts", "mts"],
+      "source": "https://node-postgres.com/features/transactions",
+      "text": "For node-postgres transactions, can a statement use pool.query while BEGIN and COMMIT use a checked-out client? Check that rollback runs on the same client before release."
+    },
+    {
+      "id": "node.pg-identifiers",
+      "roles": ["security"],
+      "extensions": ["js", "cjs", "mjs", "ts", "cts", "mts"],
+      "source": "https://node-postgres.com/features/queries",
+      "text": "PostgreSQL value parameters cannot bind column names. For dynamic sort fields in node-postgres, verify the requested name maps to an allowed identifier before it enters SQL."
+    },
+    {
+      "id": "go.rows-error",
+      "roles": ["correctness"],
+      "extensions": ["go"],
+      "source": "https://go.dev/doc/database/querying",
+      "text": "In database/sql, Rows.Next can stop after a driver error. Can a failed read after row one return partial results as success because Rows.Err is never checked?"
+    },
+    {
+      "id": "go.query-args",
+      "roles": ["security"],
+      "extensions": ["go"],
+      "source": "https://go.dev/doc/database/sql-injection",
+      "text": "For database/sql, distinguish fixed query fragments from external values. Are user values formatted into SQL before QueryContext or ExecContext instead of passed as arguments?"
+    },
+    {
+      "id": "java.jdbc-close",
+      "roles": ["correctness"],
+      "extensions": ["java"],
+      "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html",
+      "text": "For a manually managed JDBC transaction with auto-commit off, trace exceptions and early returns. Closing an active connection leaves the transaction outcome driver-dependent."
+    },
+    {
+      "id": "java.jdbc-reuse",
+      "roles": ["security"],
+      "extensions": ["java"],
+      "source": "https://docs.oracle.com/javase/tutorial/jdbc/basics/prepared.html",
+      "text": "JDBC PreparedStatement parameters persist across executions. If a statement is reused for multiple tenants, can an omitted setter reuse a prior tenant's identifier?"
+    },
+    {
+      "id": "sql.null-filter",
+      "roles": ["correctness"],
+      "extensions": ["sql", "psql"],
+      "source": "https://www.postgresql.org/docs/current/functions-subquery.html",
+      "text": "For NOT IN with a nullable subquery result, trace a nonmatching row when the subquery also returns NULL. The predicate can be unknown, so WHERE can discard that row."
+    },
+    {
+      "id": "postgres.null-unique",
+      "roles": ["correctness"],
+      "extensions": ["psql"],
+      "paths": ["db/postgres/", "db/postgresql/", "migrations/postgres/", "migrations/postgresql/"],
+      "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "text": "PostgreSQL UNIQUE permits multiple NULLs by default. If a newly nullable key protects idempotency, can two inserts with the same remaining key values now both succeed?"
+    },
+    {
+      "id": "postgres.row-policy",
+      "roles": ["security"],
+      "extensions": ["psql"],
+      "paths": ["db/postgres/", "db/postgresql/", "migrations/postgres/", "migrations/postgresql/"],
+      "source": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+      "text": "For a PostgreSQL row policy, identify the actual application role. Table owners normally bypass the policy unless forced, and BYPASSRLS roles always bypass it. Does the changed role undermine tenant isolation?"
+    },
+    {
+      "id": "sqlite.foreign-keys",
+      "roles": ["correctness"],
+      "paths": ["db/sqlite/", "migrations/sqlite/"],
+      "source": "https://www.sqlite.org/foreignkeys.html",
+      "text": "SQLite ignores PRAGMA foreign_keys changes inside a transaction. If the migration relies on enforcement, was it enabled for the current connection before BEGIN?"
+    },
+    {
+      "id": "mysql.implicit-commit",
+      "roles": ["correctness"],
+      "paths": ["db/mysql/", "migrations/mysql/"],
+      "source": "https://dev.mysql.com/doc/refman/8.4/en/implicit-commit.html",
+      "text": "In MySQL 8.4, ALTER TABLE implicitly commits the preceding transaction. If later migration work fails, would the rollback leave earlier data changes committed?"
+    }
+  ]
+}

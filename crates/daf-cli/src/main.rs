@@ -5,7 +5,8 @@
 
 use anyhow::Result;
 use clap::Parser;
-use std::io::IsTerminal;
+use daf::session::Session;
+use std::io::{IsTerminal, Read};
 use tracing_subscriber::{EnvFilter, fmt};
 
 use daf::display::banner;
@@ -19,7 +20,14 @@ async fn main() -> Result<()> {
         quiet,
         format,
         command,
-    } = Cli::parse();
+    } = if std::env::args_os().len() == 1
+        && std::io::stdin().is_terminal()
+        && std::io::stdout().is_terminal()
+    {
+        Cli::parse_from(["daf", "tui"])
+    } else {
+        Cli::parse()
+    };
 
     // ---------- tracing --------------------------------------------------
     let filter = match (quiet, verbose) {
@@ -39,7 +47,13 @@ async fn main() -> Result<()> {
         .init();
 
     // ---------- banner ---------------------------------------------------
-    if !quiet && std::io::stderr().is_terminal() && !matches!(format, daf::OutputFormat::Json) {
+    if !matches!(
+        command,
+        Command::Ask { .. } | Command::Web { .. } | Command::Repl(_) | Command::Tui(_)
+    ) && !quiet
+        && std::io::stderr().is_terminal()
+        && !matches!(format, daf::OutputFormat::Json)
+    {
         banner();
     }
 
@@ -56,6 +70,45 @@ async fn main() -> Result<()> {
 
     // ---------- dispatch -------------------------------------------------
     match &command {
+        Command::Ask {
+            settings,
+            input,
+            topic,
+        } => {
+            let mut session = Session::new(settings)?;
+            if let Some(selector) = topic {
+                session.submit(&format!("/kb {selector}")).await?;
+            }
+            let mut question = String::new();
+            if let Some(value) = input {
+                question.push_str(value);
+            } else {
+                anyhow::ensure!(
+                    !std::io::stdin().is_terminal(),
+                    "pass a question or pipe one on standard input"
+                );
+                std::io::stdin().take(16385).read_to_string(&mut question)?;
+            }
+            let reply = session.submit(&question).await?;
+            if matches!(cli.format, daf::OutputFormat::Json) {
+                println!(
+                    "{}",
+                    serde_json::json!({"reply":reply, "usage":session.stats()})
+                );
+            } else if std::io::stdout().is_terminal() {
+                println!(
+                    "{}",
+                    reply.replace(|c: char| c.is_control() && !matches!(c, '\n' | '\t'), "")
+                );
+            } else {
+                println!("{reply}");
+            }
+            Ok(())
+        }
+        Command::Repl(args) | Command::Tui(args) => {
+            daf::terminal::run(Session::new(args)?, matches!(command, Command::Tui(_))).await
+        }
+        Command::Web { settings, port } => daf::web::serve(Session::new(settings)?, *port).await,
         Command::Adapter(args) => match daf::commands::adapter::exec(args).await {
             Ok(true) => Ok(()),
             Ok(false) => std::process::exit(1),
@@ -64,6 +117,7 @@ async fn main() -> Result<()> {
                 std::process::exit(2);
             }
         },
+        Command::Knowledge(args) => daf::commands::knowledge::exec(args),
         Command::Review(args) => daf::commands::review::exec(args, &cli).await,
         Command::Init(args) => daf::commands::init::exec(args, &cli).await,
         Command::Run(args) => daf::commands::run::exec(args, &cli).await,

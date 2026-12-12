@@ -5,7 +5,18 @@
 **An evidence-driven Rust foundation for agent execution, communication and memory.**
 Created by **Darshankumar Joshi** · Apache 2.0 · early development, v0.1.0
 
-DAF makes agent infrastructure inspectable: dependency graphs, bounded execution, typed messages, encrypted secrets and persistent records. Applications supply their models, handlers and policies. Our ambition is advanced autonomous systems; our claims are limited to behavior demonstrated by code and tests.
+DAF runs dependent tasks, keeps a bounded conversation history and lets you inspect the context a reviewer will receive. Start offline with the terminal or local dashboard. Configure a provider when you want model answers.
+
+```sh
+cargo build --locked -p daf
+target/debug/daf tui
+# Or start the local dashboard and open the address it prints
+target/debug/daf web
+```
+
+Try `/topics`, `/kb botany` and `/plan` offline. To see both shadow prompts without running a model, use `DAF_PROVIDER=exec DAF_EXEC=/bin/cat target/debug/daf ask "/shadow Check the release plan"`.
+
+[Console guide](docs/CONSOLE.md) · [Model connections](docs/AI-PROVIDERS.md) · [Review and budgets](docs/CHANGED-FILE-REVIEW.md) · [Mathematical methods](docs/AI-MATH.md) · [Paper draft](research/DAF-v1.3.pdf) · [Reproduce the measurements](research/README.md)
 
 [Engineering standard](docs/STANDARD.md) · [Audit and remaining gaps](docs/AUDIT-2026-10-06.md) · [Swarm verification](docs/SWARM-VALIDATION-2026-10-06.md) · [Architecture](ARCHITECTURE.md) · [Runnable examples](examples/README.md) · [DDAL](docs/DDAL.md) · [Memory](docs/MEMORY.md)
 

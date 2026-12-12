@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "programming.duplicate-keys",
+      "roles": ["correctness"],
+      "paths": ["technology/programming/"],
+      "extensions": ["json"],
+      "source": "https://www.rfc-editor.org/rfc/rfc8259",
+      "text": "If a JSON object repeats a key such as timeout, a consumer might keep the last value or reject the input. Do the changed producer and parser agree on the intended setting?"
+    },
+    {
+      "id": "frontend.stale-effect",
+      "roles": ["correctness"],
+      "paths": ["technology/frontend/"],
+      "extensions": ["jsx", "tsx"],
+      "source": "https://react.dev/reference/react/useEffect",
+      "text": "When a React effect starts requests for A and then B, can A overwrite B if B finishes first? Check whether cleanup cancels A or guards the state update."
+    },
+    {
+      "id": "arvr.view-count",
+      "roles": ["correctness"],
+      "paths": ["technology/arvr/", "technology/ar/", "technology/vr/", "technology/webxr/"],
+      "source": "https://www.w3.org/TR/webxr/",
+      "text": "Does WebXR rendering use the current pose's views and each view's viewport? A fixed two-eye loop can fail for a single view or miss extra views."
+    },
+    {
+      "id": "ai.generation-budget",
+      "roles": ["correctness"],
+      "paths": ["technology/ai/"],
+      "source": "https://huggingface.co/docs/transformers/en/main_classes/text_generation",
+      "text": "For a decoder-only model in Transformers, max_new_tokens excludes the prompt. If only 32 context positions remain, how does a request for 128 new tokens stay within the model limit?"
+    },
+    {
+      "id": "ml.leakage",
+      "roles": ["correctness"],
+      "paths": ["technology/ml/"],
+      "source": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "text": "Does a scikit-learn scaler learn from held-out samples? Trace fit through each training fold. A validation outlier should leave the training mean unchanged."
+    },
+    {
+      "id": "ollydbg.crash-report",
+      "roles": ["correctness"],
+      "paths": ["technology/ollydbg/"],
+      "source": "https://learn.microsoft.com/en-us/windows/win32/debug/debugger-exception-handling",
+      "text": "For authorized legacy OllyDbg reports, a first-chance exception can be handled. Check the application's subsequent handler and exit status before classifying the event as a crash."
+    },
+    {
+      "id": "masm.prolog",
+      "roles": ["correctness"],
+      "paths": ["technology/masm/"],
+      "extensions": ["asm"],
+      "source": "https://learn.microsoft.com/en-us/cpp/assembler/masm/dot-endprolog?view=msvc-170",
+      "text": "In an x64 MASM PROC FRAME, did a change leave a prolog operation past .ENDPROLOG? Compare the declared boundary and unwind directives with the actual prolog."
+    },
+    {
+      "id": "assembly.callee-save",
+      "roles": ["correctness"],
+      "paths": ["technology/assembly/"],
+      "extensions": ["asm", "s"],
+      "source": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170",
+      "text": "For Windows x64 functions that change a nonvolatile register such as RBX, trace every return. Does the early error return restore the caller's value?"
+    },
+    {
+      "id": "machine-code.decode-result",
+      "roles": ["correctness"],
+      "paths": ["technology/machine-code/", "technology/machinecode/"],
+      "source": "https://llvm.org/doxygen/classllvm_1_1MCDisassembler.html",
+      "text": "For a compiler test using LLVM MCDisassembler, can SoftFail count as success? It denotes an invalid encoding even when the decoder consumed bytes. Check status and size separately."
+    },
+    {
+      "id": "memory.overlap",
+      "roles": ["correctness"],
+      "paths": ["technology/memory/"],
+      "extensions": ["c", "cpp", "h", "hpp"],
+      "source": "https://man7.org/linux/man-pages/man3/memcpy.3.html",
+      "text": "When shifting a buffer by one byte, can the memcpy ranges overlap for a length above one? Check bounds separately and use memmove when overlap is allowed."
+    },
+    {
+      "id": "powerbuilder.item-change",
+      "roles": ["correctness"],
+      "paths": ["technology/powerbuilder/"],
+      "extensions": ["srw", "sru", "srf"],
+      "source": "https://docs.appeon.com/pb2022r3/datawindow_reference/dwmeth_Update.html",
+      "text": "Does a PowerBuilder ItemChanged handler call DataWindow Update with its default AcceptText behavior? Check for event recursion and whether the pending edit actually reaches the database."
+    },
+    {
+      "id": "delphi.object-ownership",
+      "roles": ["correctness"],
+      "paths": ["technology/delphi/"],
+      "extensions": ["pas", "dpr", "dpk"],
+      "source": "https://docwiki.embarcadero.com/Libraries/Athens/en/System.Generics.Collections.TObjectList",
+      "text": "For Delphi TObjectList<T> with OwnsObjects enabled, removing an item can free it. Does the caller still use or free a saved reference after Delete?"
+    },
+    {
+      "id": "encryption.gcm-nonce",
+      "roles": ["security"],
+      "paths": ["technology/encryption/"],
+      "source": "https://cryptography.io/en/latest/hazmat/primitives/aead/",
+      "text": "For AES-GCM, can a restarted worker reuse a nonce with the same key? Check counter persistence and how separate workers divide the nonce space."
+    },
+    {
+      "id": "cryptography.hmac-comparison",
+      "roles": ["security"],
+      "paths": ["technology/cryptography/"],
+      "source": "https://docs.python.org/3/library/hmac.html",
+      "text": "When Python verifies an externally supplied HMAC, is the expected tag compared with hmac.compare_digest? Check that both values have the same encoding and type."
+    },
+    {
+      "id": "solidity.signed-division",
+      "roles": ["correctness"],
+      "paths": ["technology/solidity/"],
+      "extensions": ["sol"],
+      "source": "https://docs.soliditylang.org/en/latest/types.html",
+      "text": "Solidity signed integer division rounds toward zero. For a runtime int256 value of -5 divided by 2, does accounting require the result -2 or a floor of -3?"
+    },
+    {
+      "id": "reverse-engineering.record-layout",
+      "roles": ["correctness"],
+      "paths": ["technology/reverse-engineering/", "technology/interoperability/"],
+      "source": "https://docs.python.org/3/library/struct.html",
+      "text": "For authorized interoperability using Python struct, verify byte order and padding against a known record. Does a little-endian file still parse correctly on a second architecture?"
+    },
+    {
+      "id": "cybersec.log-redaction",
+      "roles": ["security"],
+      "paths": ["technology/cybersec/", "technology/cybersecurity/"],
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "text": "On a failed request, does the error path log raw headers or passwords? Check with synthetic values that credentials and access tokens are absent from captured logs."
+    }
+  ]
+}

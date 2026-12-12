@@ -43,6 +43,14 @@ chrono.workspace = true
 uuid.workspace = true
 serde_yaml_ng.workspace = true
 
+crossterm = "0.29"
+unicode-segmentation = "1"
+unicode-width = "0.2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+axum.workspace = true
+blake3.workspace = true
+async-trait.workspace = true
+
 [dev-dependencies]
 assert_cmd.workspace = true
 predicates.workspace = true
