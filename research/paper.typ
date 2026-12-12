@@ -77,7 +77,7 @@
 ]
 #let v12 = "https://doi.org/10.5281/zenodo.23862739"
 #let v11 = "https://doi.org/10.5281/zenodo.23772808"
-#let repo = "https://github.com/darshjme/DAF"
+#let repo = "https://github.com/darshjme/daf"
 #let data = json("results.json")
 #let dec(x, digits: 3) = {
   let parts = str(calc.round(x, digits: digits)).split(".")
@@ -94,7 +94,7 @@
 #v(9pt)
 #text(font: sans, size: 11pt, weight: "bold", fill: ink)[Darshankumar Joshi] #h(8pt) #small[Independent researcher]
 #v(-4pt)
-#small[#link("mailto:darshjme@gmail.com")[darshjme\@gmail.com]   ·   #link(repo)[Repository]   ·   #link(v12)[Prior paper and source archive, v1.2]]
+#small[#link("mailto:darshjme@gmail.com")[darshjme\@gmail.com]   ·   #link(repo)[Repository]   ·   #link("https://doi.org/10.5281/zenodo.25109379")[10.5281/zenodo.25109379]]
 #v(5pt)
 #line(length: 100%, stroke: 1pt + teal)
 
@@ -431,4 +431,4 @@ Separating graph construction from scheduling follows the distinction in Dask’
   *4.* Darshankumar Joshi. #link(repo)[DAF source]. See `crates/daf-graph/src`, `benchmarks/examples` and the repository guides `docs/PORTABLE-ADAPTER.md` and `docs/REMOTE.md`.
 ]
 #v(5pt)
-#small[© 2026 Darshankumar Joshi. Paper, figures and curated data under #link("https://creativecommons.org/licenses/by/4.0/")[CC BY 4.0]. Code under Apache 2.0. Historical timings are unchanged. This unreviewed draft has no assigned version DOI.]
+#small[© 2026 Darshankumar Joshi. Paper, figures and curated data under #link("https://creativecommons.org/licenses/by/4.0/")[CC BY 4.0]. Code under Apache 2.0. Historical timings are unchanged. This preprint has not undergone peer review. #link("https://doi.org/10.5281/zenodo.25109379")[10.5281/zenodo.25109379].]

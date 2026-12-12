@@ -16,7 +16,7 @@ target/debug/daf web
 
 Try `/topics`, `/kb botany` and `/plan` offline. To see both shadow prompts without running a model, use `DAF_PROVIDER=exec DAF_EXEC=/bin/cat target/debug/daf ask "/shadow Check the release plan"`.
 
-[Console guide](docs/CONSOLE.md) · [Model connections](docs/AI-PROVIDERS.md) · [Review and budgets](docs/CHANGED-FILE-REVIEW.md) · [Mathematical methods](docs/AI-MATH.md) · [Paper draft](research/DAF-v1.3.pdf) · [Reproduce the measurements](research/README.md)
+[Console guide](docs/CONSOLE.md) · [Model connections](docs/AI-PROVIDERS.md) · [Review and budgets](docs/CHANGED-FILE-REVIEW.md) · [Mathematical methods](docs/AI-MATH.md) · [Preprint v1.3](research/DAF-v1.3.pdf) · [Zenodo evidence](https://doi.org/10.5281/zenodo.25109379) · [Reproduce the measurements](research/README.md)
 
 [Engineering standard](docs/STANDARD.md) · [Audit and remaining gaps](docs/AUDIT-2026-10-06.md) · [Swarm verification](docs/SWARM-VALIDATION-2026-10-06.md) · [Architecture](ARCHITECTURE.md) · [Runnable examples](examples/README.md) · [DDAL](docs/DDAL.md) · [Memory](docs/MEMORY.md)
 

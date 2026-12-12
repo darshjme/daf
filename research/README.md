@@ -1,6 +1,6 @@
 # Reproduce the DAF v1.3 paper
 
-Read [Where DAF saves time](DAF-v1.3.pdf) or start with the offline checks below. Run commands in one Unix Bash session at the repository root or inside the extracted `DAF-v1.3/` directory. Stop if a command fails. The examples save new work in a temporary directory.
+Read [Where DAF saves time](DAF-v1.3.pdf), download the [v1.3 evidence package from Zenodo](https://doi.org/10.5281/zenodo.25109379) or start with the offline checks below. Run commands in one Unix Bash session at the repository root or inside the extracted `DAF-v1.3/` directory. Stop if a command fails. The examples save new work in a temporary directory.
 
 ## Verify the frozen evidence
 
